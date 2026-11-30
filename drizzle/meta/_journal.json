@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792062802061,
+      "tag": "0000_slim_amazoness",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1792147099295,
+      "tag": "0001_peaceful_bloodstorm",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1792149156530,
+      "tag": "0002_careless_trish_tilby",
+      "breakpoints": true
+    }
+  ]
+}
