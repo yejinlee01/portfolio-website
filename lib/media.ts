@@ -1,14 +1,5 @@
-import thumbnailKeys from "./map-thumbnail-keys.json";
+import type { ProjectImage } from "./archive";
+import { sitePath } from "./site-path";
 
-const thumbnails = new Set(thumbnailKeys);
-const previewKey = (key: string) => key.replace(/^snapshot-/, "");
-
-export function mediaUrl(key: string) {
-  if (key.startsWith("snapshot-") && thumbnails.has(previewKey(key))) return `/copy-work/${encodeURIComponent(previewKey(key))}.webp`;
-  return `/media/${encodeURIComponent(key)}`;
-}
-
-export function mapThumbnailUrl(key: string) {
-  const name = previewKey(key);
-  return thumbnails.has(name) ? `/map-thumbs/${encodeURIComponent(name)}.webp` : mediaUrl(key);
-}
+export const mediaUrl = (image: ProjectImage) => sitePath(`/copy-work/${encodeURIComponent(image.file)}`);
+export const mapThumbnailUrl = (image: ProjectImage) => sitePath(`/map-thumbs/${encodeURIComponent(image.file)}`);

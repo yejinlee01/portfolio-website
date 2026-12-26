@@ -1,6 +1,6 @@
 export type Point = { x: number; y: number };
 export type Bounds = { left: number; top: number; right: number; bottom: number };
-type Period = { width: number; height: number; stagger: number; columnDrop: number };
+export type Period = { width: number; height: number; stagger: number; columnDrop: number };
 
 export function mapCells(bounds: Bounds, period: Period, padX = 0, padY = padX) {
   const cells = [];

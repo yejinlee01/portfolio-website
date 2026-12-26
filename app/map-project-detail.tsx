@@ -12,8 +12,8 @@ export type MapSelection = {
   origin: { x: number; y: number; width: number; height: number };
 };
 
-export default function MapProjectDetail({ selection, title, hasContact, language, onClose }: {
-  selection: MapSelection; title: string; hasContact: boolean; language: "ko" | "en"; onClose: () => void;
+export default function MapProjectDetail({ selection, title, language, onClose }: {
+  selection: MapSelection; title: string; language: "ko" | "en"; onClose: () => void;
 }) {
   const { project, origin } = selection;
   const headingId = useId();
@@ -59,15 +59,15 @@ export default function MapProjectDetail({ selection, title, hasContact, languag
   };
 
   return <dialog className="map-detail-dialog" ref={dialog} aria-labelledby={headingId} onClose={onClose}>
-    <PortfolioHeader title={title} hasContact={hasContact} language={language} />
+    <PortfolioHeader title={title} language={language} />
     <div className="map-detail-toolbar">
       <button ref={closeButton} type="button" onClick={() => dialog.current?.close()}>{text("지도 돌아가기", "Back to map")} <span aria-hidden="true">×</span></button>
     </div>
     <div className={`map-detail-layout${image ? "" : " is-text-only"}`}>
       {image && <figure className="map-detail-figure" tabIndex={-1} ref={figure}>
         <div className="map-detail-frame" ref={frame}>
-          <img src={mapThumbnailUrl(image.storageKey)} alt="" aria-hidden="true" />
-          <img key={image.id} className={loadedId === image.id ? "is-loaded" : ""} src={mediaUrl(image.storageKey)} alt={alt || name} decoding="async" onLoad={() => setLoadedId(image.id)} />
+          <img src={mapThumbnailUrl(image)} alt="" aria-hidden="true" />
+          <img key={image.id} className={loadedId === image.id ? "is-loaded" : ""} src={mediaUrl(image)} alt={alt || name} decoding="async" onLoad={() => setLoadedId(image.id)} />
         </div>
         {alt && alt !== name && <figcaption>{alt}</figcaption>}
       </figure>}
@@ -82,7 +82,7 @@ export default function MapProjectDetail({ selection, title, hasContact, languag
             const index = project.images.indexOf(photo) + 1;
             const caption = text(photo.altKo, photo.altEn);
             return <button key={photo.id} type="button" onClick={() => showImage(photo)} aria-label={caption ? text(`사진 ${index}: ${caption} 확대`, `Enlarge image ${index}: ${caption}`) : text(`사진 ${index} 확대`, `Enlarge image ${index}`)}>
-              <img src={mapThumbnailUrl(photo.storageKey)} alt="" loading="lazy" decoding="async" />
+              <img src={mapThumbnailUrl(photo)} alt="" loading="lazy" decoding="async" />
               <span>{String(index).padStart(2, "0")}{caption && ` · ${caption}`}</span>
             </button>;
           })}</div>

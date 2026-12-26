@@ -1,9 +1,6 @@
-import { readArchive } from "@/lib/archive";
+import { archive } from "@/lib/archive";
 import LandingMap from "./landing-map";
 
-export const dynamic = "force-dynamic";
-
-export default async function Home() {
-  const { projects, settings } = await readArchive();
-  return <LandingMap projects={projects} title={settings.siteTitle} hasContact={Boolean(settings.contactEmail || settings.profileLinks.length)} />;
+export default function Home() {
+  return <LandingMap projects={archive.projects} title={archive.settings.siteTitle} />;
 }
