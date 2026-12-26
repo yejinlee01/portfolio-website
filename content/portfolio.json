@@ -290,32 +290,32 @@
         {
           "id": "f6e9b5cc-c561-417b-9d67-2f5824225f5f",
           "file": "341c3d6f-09a0-428a-b98d-a22f0e923ecd.png.webp",
-          "width": 2000,
-          "height": 667,
+          "width": 4000,
+          "height": 1333,
           "altKo": "",
           "altEn": ""
         },
         {
           "id": "54f07074-9b94-44f4-b95f-599d78f1de90",
           "file": "03bd4f2b-efac-4ce7-9c44-6d63f2f52558.png.webp",
-          "width": 2000,
-          "height": 1318,
+          "width": 2510,
+          "height": 1654,
           "altKo": "퐁낭",
           "altEn": ""
         },
         {
           "id": "9fca8542-7a5d-4270-aed1-d4a0172cfe1a",
           "file": "9354855f-3a50-4a38-8cdd-7e5953266a60.png.webp",
-          "width": 2000,
-          "height": 1318,
+          "width": 2510,
+          "height": 1654,
           "altKo": "산담",
           "altEn": ""
         },
         {
           "id": "3db4ca27-3af2-4d6f-9c7e-45af234ae5c1",
           "file": "1b121090-8c26-436f-b2ec-d371e5697e40.png.webp",
-          "width": 2000,
-          "height": 1318,
+          "width": 2510,
+          "height": 1654,
           "altKo": "올레",
           "altEn": ""
         }
@@ -344,32 +344,32 @@
         {
           "id": "047e7e97-9fc1-5202-abf2-d847d6d958a0",
           "file": "7b48df67-8f19-521b-bb6c-a9e57f989c72.png.webp",
-          "width": 2000,
-          "height": 933,
+          "width": 4000,
+          "height": 1866,
           "altKo": "정면 투시도",
           "altEn": "Front view"
         },
         {
           "id": "8895a1cb-c094-554f-b116-0a8aa5a8766d",
           "file": "1103ecf4-5fe6-56f6-a893-45ec70d13acc.png.webp",
-          "width": 1687,
-          "height": 1198,
+          "width": 4000,
+          "height": 2801,
           "altKo": "횡단면도",
           "altEn": "Cross section"
         },
         {
           "id": "231a8956-9eaa-50c4-84a8-1878414b5f2e",
           "file": "b9c4d1ec-623a-50f0-b2c2-c0f53dc3966d.png.webp",
-          "width": 1354,
-          "height": 1065,
+          "width": 4000,
+          "height": 3121,
           "altKo": "종단면도",
           "altEn": "Longitudinal section"
         },
         {
           "id": "fd2390e1-f1e4-5de8-bf37-c0d0dae89792",
           "file": "6462f1e9-e4c9-56fc-a121-cdddafba7acd.png.webp",
-          "width": 1367,
-          "height": 1708,
+          "width": 3152,
+          "height": 4000,
           "altKo": "상세 입단면도",
           "altEn": "Detailed wall section"
         }
@@ -398,16 +398,16 @@
         {
           "id": "96ef597f-252e-5033-8216-bc2626e40241",
           "file": "3b3afbc5-4471-5290-a9fb-b2c4717e08b8.png.webp",
-          "width": 2000,
-          "height": 1126,
+          "width": 3200,
+          "height": 1801,
           "altKo": "나무와 둥지",
           "altEn": "The tree and its nests"
         },
         {
           "id": "2b2ca35e-b0de-540a-b49f-38aa1c4d9695",
           "file": "bcb75f64-0c15-5f01-b836-7c6a5e26d7e6.png.webp",
-          "width": 2000,
-          "height": 1000,
+          "width": 3200,
+          "height": 1600,
           "altKo": "앱 화면: 한적한 길 찾기, 씨앗 심기, 나무 키우기, 둥지 틀기",
           "altEn": "App screens: discover, plant, grow, nest"
         },
@@ -460,24 +460,24 @@
         {
           "id": "e475040a-19d9-5ad1-8ab9-c4dbb94c9af7",
           "file": "091c7673-019d-583c-9ddc-a3aeec1a3f03.png.webp",
-          "width": 2000,
-          "height": 1125,
+          "width": 3200,
+          "height": 1800,
           "altKo": "방 전체",
           "altEn": "The whole room"
         },
         {
           "id": "5d7fbddb-dbb1-55b7-a0ce-7a5bc09bc79b",
           "file": "e076f4a5-e903-5c59-aa81-72957352883a.png.webp",
-          "width": 2000,
-          "height": 1745,
+          "width": 2400,
+          "height": 2094,
           "altKo": "버즈아이 아이소메트릭",
           "altEn": "Bird’s-eye isometric"
         },
         {
           "id": "9cce05fe-6ca9-54e7-ae05-5d10658a7de0",
           "file": "f55d343e-90ca-5193-a492-15bbd0e4d17d.png.webp",
-          "width": 2000,
-          "height": 1693,
+          "width": 2800,
+          "height": 2370,
           "altKo": "평면도",
           "altEn": "Floor plan"
         }
@@ -506,24 +506,24 @@
         {
           "id": "691b2624-849e-541c-a7e4-f6101d97ccc5",
           "file": "f40d334a-a1f5-52ec-9697-ca6ffb125bcf.png.webp",
-          "width": 2000,
-          "height": 1990,
+          "width": 2640,
+          "height": 2627,
           "altKo": "채용 공고와 채용 달력",
           "altEn": "Job openings and calendar"
         },
         {
           "id": "b746366b-a3e5-5d72-93bf-0b322ed4ae75",
           "file": "ce831ef5-be9e-581f-a800-12f1bf2f40a6.png.webp",
-          "width": 1040,
-          "height": 650,
+          "width": 3200,
+          "height": 1999,
           "altKo": "채용 공고 목록",
           "altEn": "Job list"
         },
         {
           "id": "85c22ba6-667d-5b10-ba00-4b4e22ca3c72",
           "file": "0e6571be-2f65-5a19-aeb2-1602a61d5ab0.png.webp",
-          "width": 1040,
-          "height": 650,
+          "width": 3200,
+          "height": 1999,
           "altKo": "채용 달력",
           "altEn": "Recruitment calendar"
         }
@@ -552,16 +552,16 @@
         {
           "id": "17b84dad-905c-47e1-a8ad-5cae89ca7cf8",
           "file": "843fdc8f-6da0-48e8-92c6-5daa159f0784.jpg.webp",
-          "width": 2000,
-          "height": 1493,
+          "width": 2400,
+          "height": 1792,
           "altKo": "",
           "altEn": ""
         },
         {
           "id": "28c867ca-b7de-4045-8e7d-fb8e8f220f6f",
           "file": "2e51f6ac-0937-491c-a2e0-c1f1c68353e5.jpg.webp",
-          "width": 2000,
-          "height": 1403,
+          "width": 2464,
+          "height": 1728,
           "altKo": "",
           "altEn": ""
         }
@@ -690,24 +690,24 @@
         {
           "id": "f1e60f67-cda7-4d4d-b5b2-597c41a3b641",
           "file": "c37d2c32-b10b-4b90-a561-c628e4e04fdc.jpg.webp",
-          "width": 2000,
-          "height": 1500,
+          "width": 3200,
+          "height": 2400,
           "altKo": "",
           "altEn": ""
         },
         {
           "id": "f544c4ee-7c92-4fa3-bf3f-dd776fc302f2",
           "file": "5691e202-af0d-48b2-9948-8afaa07164e1.jpg.webp",
-          "width": 1500,
-          "height": 2000,
+          "width": 2400,
+          "height": 3200,
           "altKo": "",
           "altEn": ""
         },
         {
           "id": "39aa1979-632c-4939-8fc4-d3e977224444",
           "file": "2847d7c2-1db0-4d11-b61e-1b57229c6348.jpg.webp",
-          "width": 2000,
-          "height": 1500,
+          "width": 3200,
+          "height": 2400,
           "altKo": "",
           "altEn": ""
         }
@@ -736,8 +736,8 @@
         {
           "id": "4cadc182-3cee-4dc2-bf25-f171372197d5",
           "file": "1d25240f-a71f-4f61-aba5-007af02bafc7.png.webp",
-          "width": 2000,
-          "height": 1125,
+          "width": 2560,
+          "height": 1440,
           "altKo": "",
           "altEn": ""
         }
@@ -766,16 +766,16 @@
         {
           "id": "08730ee0-8505-404b-a204-2c268ee3ebc7",
           "file": "b39da70e-de22-4395-ac24-2686aa5830f4.jpg.webp",
-          "width": 2000,
-          "height": 1500,
+          "width": 3200,
+          "height": 2400,
           "altKo": "",
           "altEn": ""
         },
         {
           "id": "728300f5-184c-4ce6-9732-3dba0d4f1610",
           "file": "bf78dac3-acff-4c9d-84aa-dfe99b2e3951.jpg.webp",
-          "width": 2000,
-          "height": 1126,
+          "width": 3200,
+          "height": 1802,
           "altKo": "",
           "altEn": ""
         }

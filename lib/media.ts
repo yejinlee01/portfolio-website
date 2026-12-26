@@ -1,5 +1,8 @@
 import type { ProjectImage } from "./archive";
 import { sitePath } from "./site-path";
 
-export const mediaUrl = (image: ProjectImage) => sitePath(`/copy-work/${encodeURIComponent(image.file)}`);
-export const mapThumbnailUrl = (image: ProjectImage) => sitePath(`/map-thumbs/${encodeURIComponent(image.file)}`);
+// Raise this after replacing photos under the same file name, so browsers fetch the new ones.
+const IMAGE_VERSION = 2;
+
+export const mediaUrl = (image: ProjectImage) => sitePath(`/copy-work/${encodeURIComponent(image.file)}`) + `?v=${IMAGE_VERSION}`;
+export const mapThumbnailUrl = (image: ProjectImage) => sitePath(`/map-thumbs/${encodeURIComponent(image.file)}`) + `?v=${IMAGE_VERSION}`;

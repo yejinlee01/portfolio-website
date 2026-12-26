@@ -10,8 +10,8 @@ Next.js로 만든 정적 사이트입니다. `main`에 올리면 GitHub Pages에
 
 이미지는 같은 파일 이름으로 두 곳에 넣습니다.
 
-- `public/copy-work/`: 큰 이미지 (긴 변 2000px, webp)
-- `public/map-thumbs/`: 메인 지도용 (긴 변 500px, webp)
+- `public/copy-work/`: 큰 이미지 (긴 변 3200px, webp)
+- `public/map-thumbs/`: 메인 지도와 작품 목록용 (긴 변 1200px, webp)
 
 `width`와 `height`에는 큰 이미지의 크기를 적습니다. 메인 지도의 사진 틀이 이 비율을 따릅니다.
 
