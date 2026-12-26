@@ -6,6 +6,7 @@ import { mapThumbnailUrl } from "@/lib/media";
 import { projectPath, sitePath } from "@/lib/site-path";
 import PortfolioHeader from "./portfolio-header";
 import MapProjectDetail, { type MapSelection } from "./map-project-detail";
+import MapImage from "./map-image";
 import { settleTiles, tileBox, type TileBox } from "./map-layout";
 import { mapCells, nearestCopy, occurrenceId, ripplingPath, type Point } from "./map-field";
 import { useMapCamera } from "./map-camera";
@@ -246,7 +247,7 @@ export default function LandingMap({ projects, title }: { projects: Project[]; t
               setHovered(null);
               setSelection({ project: tile.project, image: tile.image, origin: { x, y, width, height } });
             }}>
-            {tile.image ? <img src={mapThumbnailUrl(tile.image)} alt="" draggable={false} /> : <span aria-hidden="true">{name}</span>}
+            {tile.image ? <MapImage src={mapThumbnailUrl(tile.image)} /> : <span aria-hidden="true">{name}</span>}
             <span className="map-tile-label" aria-hidden="true">{name}{tile.project.year && <small>{tile.project.year}</small>}</span>
           </a>;
         })}
