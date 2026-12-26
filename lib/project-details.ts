@@ -4,7 +4,7 @@ export function projectDetails(project: Project, language: "ko" | "en") {
   const text = (ko: string, en: string) => language === "ko" ? ko || en : en || ko;
   const content = text(project.bodyKo, project.bodyEn);
   // The portfolio stores this editable information in a final labelled paragraph.
-  const match = content.match(/(?:^|\n\n)(?:유형|Type):\s*([^\n]+)\n(?:프로그램|Program):\s*([^\n]+)\n(?:층수|Floors):\s*([^\n]+)\s*$/);
+  const match = content.match(/(?:^|\n\n)(?:유형|Type):\s*([^\n]+)\n(?:프로그램|Program):\s*([^\n]+)(?:\n(?:층수|Floors):\s*([^\n]+))?\s*$/);
   return {
     body: match ? content.slice(0, match.index).trimEnd() : content,
     metadata: [

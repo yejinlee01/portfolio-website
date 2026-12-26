@@ -22,6 +22,13 @@
       "when": 1792149156530,
       "tag": "0002_careless_trish_tilby",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1798243200000,
+      "tag": "0003_add_2026_projects",
+      "breakpoints": true
     }
   ]
 }
