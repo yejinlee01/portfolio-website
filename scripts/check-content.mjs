@@ -12,7 +12,7 @@ for (const project of projects) {
   for (const id of project.categoryIds) assert.ok(known.has(id), `Unknown category in ${project.titleKo}`);
   for (const image of project.images) {
     assert.ok(image.width > 0 && image.height > 0, `Missing image size: ${image.file}`);
-    for (const folder of ["copy-work", "map-thumbs"]) assert.ok(existsSync(at(`public/${folder}/${image.file}`)), `Missing ${folder}/${image.file}`);
+    for (const folder of ["copy-work", "map-thumbs", "map-thumbs-small"]) assert.ok(existsSync(at(`public/${folder}/${image.file}`)), `Missing ${folder}/${image.file}`);
   }
 }
 for (const url of [...settings.profileLinks.map((link) => link.url), ...projects.map((project) => project.videoUrl).filter(Boolean)]) assert.equal(new URL(url).protocol, "https:");

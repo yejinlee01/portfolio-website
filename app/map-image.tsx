@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 const RETRIES = 3;
 
 /** Map photo that asks again when a request fails, instead of staying blank. */
-export default function MapImage({ src }: { src: string }) {
+export default function MapImage({ src, small, width }: { src: string; small: string; width: number }) {
   const [attempt, setAttempt] = useState(0);
   const image = useRef<HTMLImageElement>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
@@ -20,5 +20,7 @@ export default function MapImage({ src }: { src: string }) {
     if (el?.complete && !el.naturalWidth) timer.current = setTimeout(() => setAttempt(1), 600);
     return () => clearTimeout(timer.current);
   }, []);
-  return <img ref={image} src={attempt ? `${src}&retry=${attempt}` : src} alt="" draggable={false} onError={retry} />;
+  const suffix = attempt ? `&retry=${attempt}` : "";
+  // The map zooms up to 2x, so ask for twice the resting width.
+  return <img ref={image} srcSet={`${small}${suffix} 600w, ${src}${suffix} 1200w`} sizes={`${Math.ceil(width * 2)}px`} src={src + suffix} alt="" draggable={false} onError={retry} />;
 }

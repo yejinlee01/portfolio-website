@@ -5,7 +5,7 @@
 .map-stage:focus-visible{background:transparent;outline:1px dashed var(--muted)}
 .map-stage.is-dragging,.map-stage.is-dragging .map-tile{cursor:grabbing}
 .map-stage.is-dragging .map-tile-label{opacity:0}
-.map-world{position:absolute;top:0;left:0;transform-origin:50% 50%;user-select:none;will-change:transform}
+.map-world{position:absolute;top:0;left:0;transform-origin:50% 50%;user-select:none}
 .map-threads{position:absolute;top:0;left:0;overflow:visible;pointer-events:none}
 .map-threads defs path{vector-effect:non-scaling-stroke}
 .map-threads use{fill:none;stroke-width:1.18;stroke-linecap:round;opacity:.83;transition:opacity .18s,stroke .18s,stroke-width .18s}

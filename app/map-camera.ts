@@ -31,6 +31,7 @@ export function useMapCamera(stage: RefObject<HTMLElement | null>, world: RefObj
   const previousTime = useRef(0);
   const inertia = useRef<Point | null>(null);
   const motionAllowed = useRef(false);
+  const sharpen = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const [motion, setMotion] = useState(false);
   const [sceneBounds, setSceneBounds] = useState(() => boundsOf(frame.current, START, width, height, SCENE_MARGIN));
   const cached = useRef(sceneBounds);
@@ -43,6 +44,11 @@ export function useMapCamera(stage: RefObject<HTMLElement | null>, world: RefObj
 
   const draw = useCallback((view: View) => {
     if (!world.current) return;
+    // Keep a cached layer only while moving. Left on, browsers stretch the first bitmap when zooming and photos blur.
+    const layer = world.current;
+    layer.style.willChange = "transform";
+    clearTimeout(sharpen.current);
+    sharpen.current = setTimeout(() => { layer.style.willChange = "auto"; }, 140);
     const f = frame.current;
     world.current.style.transform = `translate3d(${(f.w-width)/2+view.x}px,${(f.h-height)/2+view.y}px,0) scale(${scaleOf(f, view, width, height)})`;
   }, [height, width, world]);
@@ -127,6 +133,7 @@ export function useMapCamera(stage: RefObject<HTMLElement | null>, world: RefObj
       preference.removeEventListener("change", updateMotion);
       if (pending.current !== null) cancelAnimationFrame(pending.current);
       pending.current = null;
+      clearTimeout(sharpen.current);
       previousTime.current = 0;
     };
   }, [draw, publish, stage]);

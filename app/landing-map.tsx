@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useMemo, useRef, useState, type PointerEvent } from "react";
 import type { Project } from "@/lib/archive";
-import { mapThumbnailUrl } from "@/lib/media";
+import { mapThumbnailUrl, smallThumbnailUrl } from "@/lib/media";
 import { projectPath, sitePath } from "@/lib/site-path";
 import PortfolioHeader from "./portfolio-header";
 import MapProjectDetail, { type MapSelection } from "./map-project-detail";
@@ -247,7 +247,7 @@ export default function LandingMap({ projects, title }: { projects: Project[]; t
               setHovered(null);
               setSelection({ project: tile.project, image: tile.image, origin: { x, y, width, height } });
             }}>
-            {tile.image ? <MapImage src={mapThumbnailUrl(tile.image)} /> : <span aria-hidden="true">{name}</span>}
+            {tile.image ? <MapImage src={mapThumbnailUrl(tile.image)} small={smallThumbnailUrl(tile.image)} width={tile.width} /> : <span aria-hidden="true">{name}</span>}
             <span className="map-tile-label" aria-hidden="true">{name}{tile.project.year && <small>{tile.project.year}</small>}</span>
           </a>;
         })}
