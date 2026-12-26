@@ -58,7 +58,7 @@
 .map-detail-gallery h2{margin:0 0 14px;font:400 15px/1.4 var(--portfolio-serif)}
 .map-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
 .map-gallery-grid button{min-width:0;padding:0;border:0;background:transparent;text-align:left;color:var(--ink)}
-.map-gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#f5f5f5}
+.map-gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:contain;object-position:left bottom}
 .map-gallery-grid span{display:block;margin-top:6px;overflow-wrap:anywhere;font:11px/1.35 var(--mono)}
 .map-gallery-grid button:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:3px}
 .map-detail-figure:focus-visible{background:transparent}

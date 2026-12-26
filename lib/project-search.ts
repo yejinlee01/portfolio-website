@@ -5,7 +5,6 @@ export function searchProjects(projects: Project[], categories: Category[], quer
   const words = normalize(query).split(" ").filter(Boolean);
   if (!words.length) return [];
   return projects.filter(project => {
-    if (project.status !== "published") return false;
     const categoryNames = categories.filter(category => project.categoryIds.includes(category.id)).flatMap(category => [category.nameKo, category.nameEn]);
     const text = normalize([project.titleKo, project.titleEn, project.summaryKo, project.summaryEn, project.bodyKo, project.bodyEn, project.year, project.locationKo, project.locationEn, project.roleKo, project.roleEn, project.mediumKo, project.mediumEn, ...categoryNames].filter(Boolean).join(" "));
     return words.every(word => text.includes(word));

@@ -1,7 +1,7 @@
 import type { Settings } from "@/lib/archive";
-import { resumeSections } from "@/lib/about-content";
+import { resumeSections } from "@/lib/resume-sections";
 
-export default function AboutContent({ settings, language, admin }: { settings: Settings; language: "ko" | "en"; admin: boolean }) {
+export default function AboutContent({ settings, language }: { settings: Settings; language: "ko" | "en" }) {
   const t = (ko: string, en: string) => language === "ko" ? ko || en : en || ko;
 
   return <section className="resume-page" aria-labelledby="about-name">
@@ -14,8 +14,7 @@ export default function AboutContent({ settings, language, admin }: { settings: 
 
     {resumeSections.map((section) => {
       const entries = settings.resumeEntries.filter((entry) => entry.section === section.value);
-      const showAdd = admin && section.value === "education" && !entries.length;
-      if (!entries.length && !showAdd) return null;
+      if (!entries.length) return null;
       const headingId = `resume-${section.value}`;
       return <section className="resume-section" key={section.value} aria-labelledby={headingId}>
         <h2 id={headingId} className="resume-label">{section.en}</h2>
@@ -27,7 +26,6 @@ export default function AboutContent({ settings, language, admin }: { settings: 
               <div><h3>{t(entry.titleKo, entry.titleEn)}</h3>{description && <p>{description}</p>}</div>
             </div>;
           })}
-          {showAdd && <a href="/admin?tab=about#resume-editor-title">{t("학력 추가", "Add education")} ↗</a>}
         </div>
       </section>;
     })}

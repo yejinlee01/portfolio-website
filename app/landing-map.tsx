@@ -3,8 +3,10 @@
 import { useEffect, useId, useMemo, useRef, useState, type PointerEvent } from "react";
 import type { Project } from "@/lib/archive";
 import { mapThumbnailUrl } from "@/lib/media";
+import { projectPath, sitePath } from "@/lib/site-path";
 import PortfolioHeader from "./portfolio-header";
 import MapProjectDetail, { type MapSelection } from "./map-project-detail";
+import { settleTiles, tileBox, type TileBox } from "./map-layout";
 import { mapCells, nearestCopy, occurrenceId, ripplingPath, type Point } from "./map-field";
 import { useMapCamera } from "./map-camera";
 import "./landing-map.css";
@@ -25,7 +27,7 @@ const POSITIONS = [
   [1310,860,102], [330,1050,126], [560,1095,108], [790,1120,114], [1010,1110,122],
   [1230,1060,104], [90,1110,98],
 ];
-type Tile = { project: Project; image?: Project["images"][number]; x: number; y: number; size: number; index: number };
+type Tile = { project: Project; image?: Project["images"][number]; index: number } & TileBox;
 const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
 const tileId = (tile: Tile) => tile.image?.id ?? tile.project.id;
 
@@ -37,12 +39,12 @@ function makeTiles(projects: Project[]) {
     }
   }
   return ordered.map((tile, i): Tile => {
-    const position = POSITIONS[i];
-    return { ...tile, x: position?.[0] ?? 170 + (i % 8) * 155, y: position?.[1] ?? HEIGHT + 80 + Math.floor((i - POSITIONS.length) / 8) * 160, size: position?.[2] ?? 108 };
+    const [x, y, size] = POSITIONS[i] ?? [170 + (i % 8) * 155, HEIGHT + 80 + Math.floor((i - POSITIONS.length) / 8) * 160, 108];
+    return { ...tile, x, y, ...tileBox(size, tile.image) };
   });
 }
 
-export default function LandingMap({ projects, title, hasContact }: { projects: Project[]; title: string; hasContact: boolean }) {
+export default function LandingMap({ projects, title }: { projects: Project[]; title: string }) {
   const graphId = useId();
   const [lang, setLang] = useState<"ko" | "en">("ko");
   const [dragging, setDragging] = useState(false);
@@ -57,13 +59,16 @@ export default function LandingMap({ projects, title, hasContact }: { projects: 
   const points = useRef(new Map<number, Point>());
   const gesture = useRef<{ start: Point; previous: Point; distance: number; moved: boolean; velocity: Point; lastTime: number } | null>(null);
   const ignoreClick = useRef(false);
-  const tiles = useMemo(() => makeTiles(projects), [projects]);
-  const period = useMemo(() => ({
-    width: WIDTH,
-    height: tiles.length <= FIRST_SCREEN_TILES ? HEIGHT : Math.ceil(Math.max(...tiles.map(tile => tile.y + tile.size / 2)) + 64),
-    stagger: 298,
-    columnDrop: 137,
-  }), [tiles]);
+  const { tiles, period } = useMemo(() => {
+    const placed = makeTiles(projects);
+    const period = {
+      width: WIDTH,
+      height: placed.length <= FIRST_SCREEN_TILES ? HEIGHT : Math.ceil(Math.max(...placed.map(tile => tile.y + tile.height / 2)) + 64),
+      stagger: 298,
+      columnDrop: 137,
+    };
+    return { tiles: settleTiles(placed, period), period };
+  }, [projects]);
   const ties = useMemo(() => projects.flatMap((project, i) => {
     const group = tiles.filter((tile) => tile.project.id === project.id);
     const paletteIndex = i % PALETTE.length;
@@ -89,9 +94,9 @@ export default function LandingMap({ projects, title, hasContact }: { projects: 
     const center = { x: bounds.left + halfW, y: bounds.top + halfH };
     const overlaps = (x1: number, y1: number, x2: number, y2: number, pad = 0) =>
       x2 >= bounds.left - pad && x1 <= bounds.right + pad && y2 >= bounds.top - pad && y1 <= bounds.bottom + pad;
-    const instances = mapCells(bounds, period, 116).flatMap(cell => tiles.flatMap(tile => {
-      const x = cell.x + tile.x, y = cell.y + tile.y, r = tile.size / 2;
-      if (!overlaps(x-r, y-r, x+r, y+r, 24)) return [];
+    const instances = mapCells(bounds, period, 180).flatMap(cell => tiles.flatMap(tile => {
+      const x = cell.x + tile.x, y = cell.y + tile.y, rx = tile.width / 2, ry = tile.height / 2;
+      if (!overlaps(x-rx, y-ry, x+rx, y+ry, 24)) return [];
       return [{ tile, x, y, id: occurrenceId(cell.col, cell.row, tileId(tile)), distance: Math.hypot((x - center.x) / halfW, (y - center.y) / halfH) }];
     }));
     const preferred = new Map<string, (typeof instances)[number]>();
@@ -202,7 +207,7 @@ export default function LandingMap({ projects, title, hasContact }: { projects: 
   };
 
   return <div className="landing-map">
-    <PortfolioHeader title={title} hasContact={hasContact} language={lang} />
+    <PortfolioHeader title={title} language={lang} />
     <main ref={stage} className={"map-stage" + (dragging ? " is-dragging" : "")} tabIndex={0} aria-label={t("작품 지도. 방향키로 이동, 더하기와 빼기로 확대 및 축소","Works map. Arrow keys pan; plus and minus zoom")}
       onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerEnd} onPointerCancel={pointerEnd}
       onLostPointerCapture={(e) => { if (e.target === e.currentTarget) pointerEnd(e); }}
@@ -228,7 +233,7 @@ export default function LandingMap({ projects, title, hasContact }: { projects: 
           const { tile, id, x, y } = instance;
           const name = t(tile.project.titleKo || tile.project.titleEn, tile.project.titleEn || tile.project.titleKo);
           return <a className={`map-tile${tile.image ? "" : " map-tile-text"}${activeTile === id ? " is-active" : ""}`} key={id} aria-label={name + (tile.index ? ` · ${tile.index + 1}` : "")} aria-haspopup="dialog"
-            href={`/works?project=${encodeURIComponent(tile.project.id)}`} tabIndex={scene.preferred.get(tileId(tile))?.id === id ? 0 : -1} style={{ left: x, top: y, width: tile.size, height: tile.size }}
+            href={projectPath(tile.project.id)} tabIndex={scene.preferred.get(tileId(tile))?.id === id ? 0 : -1} style={{ left: x, top: y, width: tile.width, height: tile.height }}
             onPointerEnter={(event) => { if (event.pointerType !== "touch") setHovered(id); }}
             onPointerLeave={() => setHovered((current) => current === id ? null : current)}
             onFocus={(event) => { if (event.currentTarget.matches(":focus-visible")) setFocused(id); reveal(instance, event.currentTarget); }}
@@ -241,14 +246,14 @@ export default function LandingMap({ projects, title, hasContact }: { projects: 
               setHovered(null);
               setSelection({ project: tile.project, image: tile.image, origin: { x, y, width, height } });
             }}>
-            {tile.image ? <img src={mapThumbnailUrl(tile.image.storageKey)} alt="" draggable={false} /> : <span aria-hidden="true">{name}</span>}
+            {tile.image ? <img src={mapThumbnailUrl(tile.image)} alt="" draggable={false} /> : <span aria-hidden="true">{name}</span>}
             <span className="map-tile-label" aria-hidden="true">{name}{tile.project.year && <small>{tile.project.year}</small>}</span>
           </a>;
         })}
       </div>
-      {!tiles.length && <div className="map-empty"><p>{t("작품 지도를 준비하고 있습니다.","The works map is being prepared.")}</p><a href="/works">{t("작품 목록 보기","Browse projects")} ↗</a></div>}
+      {!tiles.length && <div className="map-empty"><p>{t("작품 지도를 준비하고 있습니다.","The works map is being prepared.")}</p><a href={sitePath("/works/")}>{t("작품 목록 보기","Browse projects")} ↗</a></div>}
     </main>
     <footer className="map-footer"><div className="map-note"><p>{t("도면과 모형, 이미지로 공간을 만들어 가는 과정을 기록합니다. 이미지 사이의 선을 따라 작업을 탐색해 보세요.","Drawings, models and images trace the making of spaces. Follow the lines between images to explore the work.")}</p></div><div className="map-language" aria-label={t("언어","Language")}><button aria-pressed={lang==="ko"} onClick={() => language("ko")}>KO</button><span>/</span><button aria-pressed={lang==="en"} onClick={() => language("en")}>EN</button></div></footer>
-    {selection && <MapProjectDetail selection={selection} title={title} hasContact={hasContact} language={lang} onClose={closeDetail} />}
+    {selection && <MapProjectDetail selection={selection} title={title} language={lang} onClose={closeDetail} />}
   </div>;
 }
