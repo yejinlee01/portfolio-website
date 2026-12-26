@@ -11,14 +11,19 @@ import "./landing-map.css";
 
 const WIDTH = 1440, HEIGHT = 820;
 const DRAG_GAIN = .5;
-const PALETTE = ["#bedbc5", "#d6cae3", "#e8dca9", "#c0cfdf", "#ead0ca", "#d7d2c8", "#c8d0e7"];
-const FOCUS_PALETTE = ["#568564", "#866899", "#a38839", "#547692", "#b2715f", "#84785f", "#6277a7"];
+const PALETTE = ["#bedbc5", "#d6cae3", "#e8dca9", "#c0cfdf", "#ead0ca", "#d7d2c8", "#c8d0e7", "#c3dcdc", "#e6cfdc", "#d9dcb4", "#e9d3b8"];
+const FOCUS_PALETTE = ["#568564", "#866899", "#a38839", "#547692", "#b2715f", "#84785f", "#6277a7", "#4f8585", "#a05c80", "#7d8544", "#a8743a"];
+// The first 24 positions interlock within HEIGHT; later ones need a taller repeat.
+const FIRST_SCREEN_TILES = 24;
 const POSITIONS = [
   [251,105,128], [492,237,138], [740,266,104], [1059,226,126], [198,386,147],
   [605,422,118], [1193,385,128], [101,151,82], [420,91,93], [808,94,121],
   [1188,110,100], [1344,247,108], [363,476,93], [812,515,106], [1022,568,130],
   [190,628,113], [530,659,95], [700,733,121], [1173,733,122], [301,776,108],
   [1334,593,94], [963,774,89], [21,474,85], [59,740,94],
+  [160,925,118], [470,890,104], [690,925,124], [905,955,100], [1110,905,116],
+  [1310,860,102], [330,1050,126], [560,1095,108], [790,1120,114], [1010,1110,122],
+  [1230,1060,104], [90,1110,98],
 ];
 type Tile = { project: Project; image?: Project["images"][number]; x: number; y: number; size: number; index: number };
 const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
@@ -55,7 +60,7 @@ export default function LandingMap({ projects, title, hasContact }: { projects: 
   const tiles = useMemo(() => makeTiles(projects), [projects]);
   const period = useMemo(() => ({
     width: WIDTH,
-    height: tiles.length <= POSITIONS.length ? HEIGHT : Math.ceil(Math.max(...tiles.map(tile => tile.y + tile.size / 2)) + 64),
+    height: tiles.length <= FIRST_SCREEN_TILES ? HEIGHT : Math.ceil(Math.max(...tiles.map(tile => tile.y + tile.size / 2)) + 64),
     stagger: 298,
     columnDrop: 137,
   }), [tiles]);
