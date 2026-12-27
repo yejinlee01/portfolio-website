@@ -296,28 +296,36 @@
           "altEn": ""
         },
         {
-          "id": "54f07074-9b94-44f4-b95f-599d78f1de90",
-          "file": "03bd4f2b-efac-4ce7-9c44-6d63f2f52558.png.webp",
-          "width": 2510,
-          "height": 1654,
-          "altKo": "퐁낭",
-          "altEn": ""
+          "id": "30ee9000-ef52-589e-aa64-e63377fd2ff1",
+          "file": "112a6254-4349-52ef-9eea-d5090e53b01d.png.webp",
+          "width": 4000,
+          "height": 2316,
+          "altKo": "땅의 역사와 유적, 그리고 개념",
+          "altEn": "History, relics and concept"
         },
         {
-          "id": "9fca8542-7a5d-4270-aed1-d4a0172cfe1a",
-          "file": "9354855f-3a50-4a38-8cdd-7e5953266a60.png.webp",
-          "width": 2510,
-          "height": 1654,
-          "altKo": "산담",
-          "altEn": ""
+          "id": "c9e75290-7532-51df-b70a-8d0ac17ed120",
+          "file": "6c100761-b60d-5df1-b16e-d1ed9361da9f.png.webp",
+          "width": 4000,
+          "height": 2315,
+          "altKo": "산담: 평면도와 단면도",
+          "altEn": "Sandam: plans and section"
         },
         {
-          "id": "3db4ca27-3af2-4d6f-9c7e-45af234ae5c1",
-          "file": "1b121090-8c26-436f-b2ec-d371e5697e40.png.webp",
-          "width": 2510,
-          "height": 1654,
-          "altKo": "올레",
-          "altEn": ""
+          "id": "f91316d4-0581-5087-9750-9dfa57de1d7d",
+          "file": "17a6235e-f4eb-5e1b-9e14-7e600efff4da.png.webp",
+          "width": 4000,
+          "height": 2315,
+          "altKo": "퐁낭: 평면도와 단면도",
+          "altEn": "Pongnang: plans and section"
+        },
+        {
+          "id": "0d9f886c-affd-52d8-bac9-b49b44bba860",
+          "file": "2c00a0c2-e500-5a13-b8f8-ed55407d4250.png.webp",
+          "width": 4000,
+          "height": 2315,
+          "altKo": "올레: 평면도와 단면도",
+          "altEn": "Olle: plans and section"
         }
       ]
     },
@@ -350,28 +358,36 @@
           "altEn": "Front view"
         },
         {
-          "id": "8895a1cb-c094-554f-b116-0a8aa5a8766d",
-          "file": "1103ecf4-5fe6-56f6-a893-45ec70d13acc.png.webp",
+          "id": "46102042-4e4e-588a-8566-9fef396d4ee9",
+          "file": "98b0eead-5e55-599a-a66d-7ab6fc9fa880.png.webp",
           "width": 4000,
-          "height": 2801,
+          "height": 2525,
           "altKo": "횡단면도",
           "altEn": "Cross section"
         },
         {
-          "id": "231a8956-9eaa-50c4-84a8-1878414b5f2e",
-          "file": "b9c4d1ec-623a-50f0-b2c2-c0f53dc3966d.png.webp",
+          "id": "8025eacd-cc88-541e-bebc-8bae1afe7e51",
+          "file": "885d1ad3-e179-5c23-bd31-530d7cd0e143.png.webp",
           "width": 4000,
-          "height": 3121,
+          "height": 2525,
           "altKo": "종단면도",
           "altEn": "Longitudinal section"
         },
         {
-          "id": "fd2390e1-f1e4-5de8-bf37-c0d0dae89792",
-          "file": "6462f1e9-e4c9-56fc-a121-cdddafba7acd.png.webp",
-          "width": 3152,
+          "id": "75759254-61a4-5de0-a265-216caa58067c",
+          "file": "3623bd87-b7ce-5d13-8bc0-f48142d323f4.png.webp",
+          "width": 2876,
           "height": 4000,
           "altKo": "상세 입단면도",
           "altEn": "Detailed wall section"
+        },
+        {
+          "id": "7357f490-6bda-52cd-84cf-5a8bf4b57b63",
+          "file": "2a7566b6-cbe3-5501-8710-b65bad16bd1f.png.webp",
+          "width": 2876,
+          "height": 4000,
+          "altKo": "외피 분해 엑소노메트릭",
+          "altEn": "Exploded axonometric of the facade"
         }
       ]
     },
@@ -404,12 +420,20 @@
           "altEn": "The tree and its nests"
         },
         {
-          "id": "2b2ca35e-b0de-540a-b49f-38aa1c4d9695",
-          "file": "bcb75f64-0c15-5f01-b836-7c6a5e26d7e6.png.webp",
-          "width": 3200,
-          "height": 1600,
+          "id": "203d0c52-3c8e-57b0-9354-3f0c75dfc115",
+          "file": "2ae14ba4-ab71-57fb-a19c-94dd830e8a7f.png.webp",
+          "width": 3600,
+          "height": 1800,
           "altKo": "앱 화면: 한적한 길 찾기, 씨앗 심기, 나무 키우기, 둥지 틀기",
           "altEn": "App screens: discover, plant, grow, nest"
+        },
+        {
+          "id": "713748c7-fb3e-562b-b82f-82cad4953625",
+          "file": "2e9f97cf-6207-599f-8a7b-b9bb9ade5385.png.webp",
+          "width": 4000,
+          "height": 1104,
+          "altKo": "내향인의 행동 특성 네 가지",
+          "altEn": "Four behavioural traits of introverts"
         },
         {
           "id": "8ab3afe0-2227-5b88-b240-b3ae9f23328e",
@@ -420,12 +444,12 @@
           "altEn": "Shared spaces inside the tree"
         },
         {
-          "id": "e1d8a0a2-aa2e-5a04-8383-e2221e9d72d1",
-          "file": "201271fd-7112-5063-9857-4bc43a9e40d8.png.webp",
-          "width": 1670,
-          "height": 941,
-          "altKo": "둥지 상세: 펼친 상태와 접힌 상태",
-          "altEn": "Nest detail, open and folded"
+          "id": "eaf06893-6e26-580d-80fe-aa565217125c",
+          "file": "35ca7871-9eba-566b-a4ea-da800b6b5b7e.png.webp",
+          "width": 4000,
+          "height": 1325,
+          "altKo": "둥지 상세: 머물기, 내려오기, 펼치기, 다시 오르기",
+          "altEn": "Nest detail: stay, descend, open, rise again"
         }
       ]
     },
@@ -480,6 +504,84 @@
           "height": 2370,
           "altKo": "평면도",
           "altEn": "Floor plan"
+        }
+      ]
+    },
+    {
+      "id": "f863ce37-6b56-52cb-a2c3-fbc1e31e8b7f",
+      "titleKo": "명화의 재해석",
+      "titleEn": "Reinterpretation of a Masterpiece",
+      "year": "2023",
+      "locationKo": "서울특별시",
+      "locationEn": "Seoul, South Korea",
+      "roleKo": "",
+      "roleEn": "",
+      "mediumKo": "",
+      "mediumEn": "",
+      "videoUrl": "",
+      "summaryKo": "저작권이 만료된 명화를 손으로 콜라주하고 승화 전사해 넥타이와 스카프로 만들었습니다.",
+      "summaryEn": "Public-domain paintings collaged by hand, then sublimation-printed as neckties and scarves.",
+      "bodyKo": "‘예술’을 떠올릴 때 익숙하게 연상되는 명화를 패션의 언어로 다시 바라봅니다. 명화의 이미지를 수집하고 손으로 콜라주한 뒤, 디지털 작업과 후보정을 거쳐 넥타이와 스카프에 어울리는 패턴으로 완성했습니다. 이 과정에서 원작의 일부를 잘라내거나 서로 다른 장면을 겹치며 기존 이미지에 새로운 구성을 부여했습니다.\n\n서로 다른 이미지의 결합에서 비롯되는 우연성은 명화에 고정된 해석을 흔들고, 익숙한 그림에서도 미처 발견하지 못했던 이야기를 상상하게 합니다. 완성된 패턴은 승화 전사 DTP 기법으로 폴리에스터 트윌, 밀파, 쉬폰 등 다양한 원단에 출력하였으며, 같은 패턴도 원단의 질감과 투명도에 따라 그 인상이 달리 보이기도 합니다.\n\n포멀한 의상에 위트를 더하는 넥타이와 스카프를 통해, 전시 공간에서 감상하던 명화가 일상 속에서 보다 친숙하고 자유롭게 경험되는 방식을 제안합니다.\n\n유형: 패션 캡스톤디자인\n프로그램: 넥타이, 스카프",
+      "bodyEn": "This project looks again at the masterpieces that come to mind when we think of “art”, this time in the language of fashion. Images of paintings were collected and collaged by hand, then refined digitally into patterns for neckties and scarves. Cutting away parts of the originals and layering different scenes gave the familiar images a new composition.\n\nThe chance encounters between images loosen the fixed readings of each painting and invite stories that had gone unnoticed. The finished patterns were printed by sublimation transfer on polyester twill, crepe and chiffon; the same pattern reads differently with the texture and transparency of each fabric.\n\nThrough neckties and scarves that add wit to formal clothes, the project proposes a way for paintings usually seen in galleries to be experienced freely in everyday life.\n\nType: Fashion capstone design\nProgram: Neckties and scarves",
+      "categoryIds": [
+        "5dbfdb40-b1fa-423a-902c-c4038e1f3bb2"
+      ],
+      "images": [
+        {
+          "id": "1914a7bb-58be-53ff-957e-aec4dd45104d",
+          "file": "e55c8420-6d38-5070-80f3-21fc1a74e263.png.webp",
+          "width": 4000,
+          "height": 1788,
+          "altKo": "여섯 가지 착장",
+          "altEn": "Six looks"
+        },
+        {
+          "id": "44356cbe-d9c5-5099-aa28-43033e5f4ab1",
+          "file": "6b1b54b5-6919-5299-bd68-9c85bbf00d08.png.webp",
+          "width": 2741,
+          "height": 2379,
+          "altKo": "주제와 콜라주 여섯 점",
+          "altEn": "Six collages and their sources"
+        },
+        {
+          "id": "ad0c26df-a935-523c-bdae-e1131875534a",
+          "file": "829c9130-1969-59b0-b3dc-c2362f6ffaa9.png.webp",
+          "width": 4000,
+          "height": 752,
+          "altKo": "다섯 단계 제작 과정",
+          "altEn": "The process in five steps"
+        },
+        {
+          "id": "f24f7e86-4d62-51d3-a091-d9cf413a8851",
+          "file": "f3a3b8ec-c236-5e2d-9a5f-b67987095341.png.webp",
+          "width": 4000,
+          "height": 3000,
+          "altKo": "승화 전사 출력",
+          "altEn": "Sublimation printing"
+        },
+        {
+          "id": "4b419caa-13b3-536d-bf26-cf15501f7aa5",
+          "file": "881723b1-e4fa-5203-9be9-b4900ca55e88.png.webp",
+          "width": 2741,
+          "height": 1828,
+          "altKo": "넥타이 완성품",
+          "altEn": "Finished neckties"
+        },
+        {
+          "id": "9b3b8cb4-db2a-5e37-b687-902a1c73c0d2",
+          "file": "5a862ff7-5932-581c-b566-23371714f7aa.png.webp",
+          "width": 4000,
+          "height": 2528,
+          "altKo": "넥타이 도식화",
+          "altEn": "Necktie technical drawing"
+        },
+        {
+          "id": "04743ee0-5685-51cd-8717-fa0f4e115564",
+          "file": "14b34858-ed44-585f-9ab3-acbd81cf9f16.png.webp",
+          "width": 1764,
+          "height": 1765,
+          "altKo": "스카프 완성품",
+          "altEn": "Finished scarf"
         }
       ]
     },
@@ -564,6 +666,46 @@
           "height": 1728,
           "altKo": "",
           "altEn": ""
+        },
+        {
+          "id": "80b9d304-f2da-58be-a934-6041fd070961",
+          "file": "1fdbf849-db94-5815-8060-d9a3fb1dd39e.png.webp",
+          "width": 4000,
+          "height": 1839,
+          "altKo": "단면투시도",
+          "altEn": "Section perspective"
+        },
+        {
+          "id": "c8431293-7d5b-5636-95dd-651412a375be",
+          "file": "198a7a4d-2549-5402-a91c-ccb9357bcb5f.png.webp",
+          "width": 4000,
+          "height": 1007,
+          "altKo": "가트를 세 개의 층으로 바꾼 과정",
+          "altEn": "From ghat steps to three layers"
+        },
+        {
+          "id": "f306d949-e1c4-5b0d-bbb5-049d616692f3",
+          "file": "fcfb8198-8da8-507c-a32e-a3804371fe43.png.webp",
+          "width": 4000,
+          "height": 2920,
+          "altKo": "1층 평면도",
+          "altEn": "First floor plan"
+        },
+        {
+          "id": "1f560ceb-45c7-5e24-a7b1-21d34da4605c",
+          "file": "e3cbca31-a913-56dc-88d6-51d559a990cf.png.webp",
+          "width": 2480,
+          "height": 1605,
+          "altKo": "복도의 눈높이 장면",
+          "altEn": "Corridor at eye level"
+        },
+        {
+          "id": "76c9bbcb-10bb-532b-8058-2125f45c224a",
+          "file": "627df354-a7e4-5102-8ea1-be79533b76ee.png.webp",
+          "width": 2888,
+          "height": 4000,
+          "altKo": "확대 입단면 상세도",
+          "altEn": "Enlarged elevation and wall section"
         }
       ]
     },
@@ -626,6 +768,22 @@
           "height": 941,
           "altKo": "",
           "altEn": ""
+        },
+        {
+          "id": "32afcb68-2d82-5730-85af-b51e8e3cbb16",
+          "file": "d24816e2-e240-5b9e-b621-2558073ef62d.png.webp",
+          "width": 4000,
+          "height": 1849,
+          "altKo": "세대 유형과 4층 평면도",
+          "altEn": "Unit types and fourth floor plan"
+        },
+        {
+          "id": "84a88361-ec9f-5ebc-a570-5bcf74754cb5",
+          "file": "72b1ba7f-5055-5652-8572-797a7c36fb25.png.webp",
+          "width": 4000,
+          "height": 2356,
+          "altKo": "1–6층 평면도",
+          "altEn": "Plans, levels 1–6"
         }
       ]
     },
@@ -664,6 +822,14 @@
           "height": 1080,
           "altKo": "",
           "altEn": ""
+        },
+        {
+          "id": "f07c8e6b-a01e-5862-a6dc-a630ceffcdc2",
+          "file": "4794c0ad-122e-567d-a037-ec6fbe75393b.png.webp",
+          "width": 4000,
+          "height": 2544,
+          "altKo": "중앙 계단 단면투시도",
+          "altEn": "Section perspective through the central stair"
         }
       ]
     },
@@ -710,6 +876,38 @@
           "height": 2400,
           "altKo": "",
           "altEn": ""
+        },
+        {
+          "id": "761cd220-e98e-5c62-b41e-2eb592f37d4b",
+          "file": "651d1b87-9a26-5347-8342-159513a108c1.png.webp",
+          "width": 2876,
+          "height": 4000,
+          "altKo": "하나로 순환하는 네 시설",
+          "altEn": "Four facilities in one cycle"
+        },
+        {
+          "id": "1d462a42-c258-5254-b232-42224d426225",
+          "file": "d112eb7e-796f-5139-bfdf-dc3007bc9043.png.webp",
+          "width": 2876,
+          "height": 4000,
+          "altKo": "부르키나파소의 위치와 사막화",
+          "altEn": "Burkina Faso and desertification"
+        },
+        {
+          "id": "69662647-bdc7-55f5-81a0-9cffd9a280a0",
+          "file": "54290047-1ca6-5088-bb36-3d231492d593.png.webp",
+          "width": 4000,
+          "height": 2284,
+          "altKo": "빗물 저장소와 파종 시설",
+          "altEn": "Rainwater store and seeding tower"
+        },
+        {
+          "id": "28149f17-cfd9-5077-b711-588f2911500c",
+          "file": "26575f66-2dde-57d2-b17d-ae758b60ea0f.png.webp",
+          "width": 4000,
+          "height": 2386,
+          "altKo": "차양 시스템과 곡식 보관소",
+          "altEn": "Shading system and grain store"
         }
       ]
     },
