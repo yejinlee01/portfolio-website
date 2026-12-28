@@ -13,7 +13,7 @@
         "period": "",
         "titleKo": "이화여자대학교 신산업융합대학 의류산업학과 주전공",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Ewha Womans University, major in Fashion Industry",
         "descriptionEn": ""
       },
       {
@@ -22,8 +22,8 @@
         "period": "",
         "titleKo": "이화여자대학교 엘텍공과대학 건축학과 복수전공",
         "descriptionKo": "설계과목 GPA 4.37/4.5 · 건축전공 GPA 4.23/4.5 · 전체 GPA 4.20/4.5",
-        "titleEn": "",
-        "descriptionEn": ""
+        "titleEn": "Ewha Womans University, double major in Architecture",
+        "descriptionEn": "Design studio GPA 4.37/4.5 · Architecture GPA 4.23/4.5 · Cumulative GPA 4.20/4.5"
       },
       {
         "id": "cv-sua",
@@ -31,8 +31,8 @@
         "period": "2026.07–2026.11",
         "titleKo": "SUA design Lab 인턴",
         "descriptionKo": "AI 기반의 공공건축 복합화 최적화 연구 보조 및 중간주택 관련 공모전 참여",
-        "titleEn": "",
-        "descriptionEn": ""
+        "titleEn": "Intern, SUA design Lab",
+        "descriptionEn": "Assisted research on optimising mixed-use public buildings with AI; took part in a competition on middle housing"
       },
       {
         "id": "cv-open-house",
@@ -40,7 +40,7 @@
         "period": "2025.10–2025.11",
         "titleKo": "오픈하우스 진행요원",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Event staff, Open House",
         "descriptionEn": ""
       },
       {
@@ -49,8 +49,8 @@
         "period": "2023.10–2024.03",
         "titleKo": "이화여자대학교 의류소재연구실 인턴",
         "descriptionKo": "AI 생성형 데이터 전처리 사업 참여, 소재 관련 실험 보조 및 학술문헌 조사",
-        "titleEn": "",
-        "descriptionEn": ""
+        "titleEn": "Intern, Textile Materials Laboratory, Ewha Womans University",
+        "descriptionEn": "Took part in a data pre-processing project for generative AI; assisted with material experiments and literature reviews"
       },
       {
         "id": "cv-handsome",
@@ -58,8 +58,8 @@
         "period": "2022.01–2022.08",
         "titleKo": "한섬 LATT, MINE VMD실 인턴",
         "descriptionKo": "매장 디자인 무드보드 제작, 상품 연출, 촬영 지원",
-        "titleEn": "",
-        "descriptionEn": ""
+        "titleEn": "Visual merchandising intern, LATT and MINE, Handsome",
+        "descriptionEn": "Store design mood boards, product display and photo shoot support"
       },
       {
         "id": "cv-aik",
@@ -67,7 +67,7 @@
         "period": "2026",
         "titleKo": "대한건축학회 학생작품전 우수상",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Excellence Award, Student Works Exhibition, Architectural Institute of Korea",
         "descriptionEn": ""
       },
       {
@@ -76,7 +76,7 @@
         "period": "2026",
         "titleKo": "졸업설계작품 우수상",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Excellence Award, Graduation Design",
         "descriptionEn": ""
       },
       {
@@ -85,7 +85,7 @@
         "period": "2026",
         "titleKo": "건축설계7 우수작품 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Outstanding Work, Architectural Design 7",
         "descriptionEn": ""
       },
       {
@@ -94,7 +94,7 @@
         "period": "2025",
         "titleKo": "건축구조시스템 구조마스터 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Structure Master, Architectural Structural Systems",
         "descriptionEn": ""
       },
       {
@@ -103,7 +103,7 @@
         "period": "2025",
         "titleKo": "건축설계6 우수작품 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Outstanding Work, Architectural Design 6",
         "descriptionEn": ""
       },
       {
@@ -112,7 +112,7 @@
         "period": "2024",
         "titleKo": "건축설계3 우수작품 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Outstanding Work, Architectural Design 3",
         "descriptionEn": ""
       },
       {
@@ -121,16 +121,16 @@
         "period": "2023",
         "titleKo": "건축설계2 우수작품 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Outstanding Work, Architectural Design 2",
         "descriptionEn": ""
       },
       {
         "id": "cv-expression",
         "section": "awards",
         "period": "2022",
-        "titleKo": "디자인표현1 우수작품 선정",
+        "titleKo": "디자인과표현1 우수작품 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Outstanding Work, Design and Expression 1",
         "descriptionEn": ""
       },
       {
@@ -139,7 +139,7 @@
         "period": "2022",
         "titleKo": "디자인기초 우수작품 선정",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Selected Outstanding Work, Design Fundamentals",
         "descriptionEn": ""
       },
       {
@@ -148,7 +148,7 @@
         "period": "2025.12",
         "titleKo": "Urban Architecture",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Urban Architecture",
         "descriptionEn": ""
       },
       {
@@ -157,7 +157,7 @@
         "period": "2025.12",
         "titleKo": "Breathing Spaces: Rethinking Green and Open Areas in Dense Cities",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Breathing Spaces: Rethinking Green and Open Areas in Dense Cities",
         "descriptionEn": ""
       },
       {
@@ -166,7 +166,7 @@
         "period": "2024.12",
         "titleKo": "Container Units: From Creative Cuts to Vertical Layers",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Container Units: From Creative Cuts to Vertical Layers",
         "descriptionEn": ""
       },
       {
@@ -174,36 +174,36 @@
         "section": "other",
         "period": "2026.09–",
         "titleKo": "건축 AI 동아리 EAA",
-        "descriptionKo": "",
-        "titleEn": "",
-        "descriptionEn": ""
+        "descriptionKo": "건축 분야 AI 기술의 활용 방법론 연구",
+        "titleEn": "EAA, architecture and AI student society",
+        "descriptionEn": "Research on ways of using AI in architecture"
       },
       {
         "id": "cv-red",
         "section": "other",
         "period": "2022.03–2022.06",
         "titleKo": "디자인 동아리 Re:D",
-        "descriptionKo": "",
-        "titleEn": "",
-        "descriptionEn": ""
+        "descriptionKo": "포스터 그래픽 작업, 디자인 스터디 및 전시 답사",
+        "titleEn": "Re:D, design student society",
+        "descriptionEn": "Poster graphics, design study sessions and exhibition visits"
       },
       {
         "id": "cv-caret",
         "section": "other",
         "period": "2022.01–2022.07",
         "titleKo": "대학내일 트렌드 미디어 캐릿 자문단",
-        "descriptionKo": "",
-        "titleEn": "",
-        "descriptionEn": ""
+        "descriptionKo": "10·20대 트렌드 관련 자문",
+        "titleEn": "Advisory panel, Careet (trend media by Univ. Tomorrow)",
+        "descriptionEn": "Advice on trends among people in their teens and twenties"
       },
       {
         "id": "8570ba75-c26a-4bb2-ae4b-580a5ef464e6",
         "section": "exhibitions",
         "period": "2026.07",
         "titleKo": "청색공명",
-        "descriptionKo": "ECC 대신갤러리",
-        "titleEn": "",
-        "descriptionEn": ""
+        "descriptionKo": "ECC 대산갤러리",
+        "titleEn": "청색공명 (Blue Resonance)",
+        "descriptionEn": "Daesan Gallery, ECC"
       },
       {
         "id": "cv-mayday",
@@ -211,8 +211,8 @@
         "period": "2024.05–2024.06",
         "titleKo": "MAYDAY",
         "descriptionKo": "신촌 박스퀘어",
-        "titleEn": "",
-        "descriptionEn": ""
+        "titleEn": "MAYDAY",
+        "descriptionEn": "Sinchon Box Square"
       },
       {
         "id": "cv-color",
@@ -220,8 +220,8 @@
         "period": "2021.06–2021.09",
         "titleKo": "Color-Full전",
         "descriptionKo": "온라인",
-        "titleEn": "",
-        "descriptionEn": ""
+        "titleEn": "Color-Full",
+        "descriptionEn": "Online"
       },
       {
         "id": "cv-languages",
@@ -229,16 +229,79 @@
         "period": "",
         "titleKo": "한국어 (Native), 영어 (Fluent), 일본어 (Intermediate)",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Korean (native), English (fluent), Japanese (intermediate)",
         "descriptionEn": ""
       },
       {
         "id": "cv-skills",
         "section": "skills",
         "period": "",
-        "titleKo": "Rhino, SketchUp, AutoCAD, D5, Twinmotion, Enscape, Photoshop, Illustrator, InDesign, Premiere Pro",
+        "titleKo": "Rhino, Grasshopper, SketchUp, AutoCAD, D5, Twinmotion, Enscape, Photoshop, Illustrator, InDesign, Premiere Pro",
         "descriptionKo": "",
-        "titleEn": "",
+        "titleEn": "Rhino, Grasshopper, SketchUp, AutoCAD, D5, Twinmotion, Enscape, Photoshop, Illustrator, InDesign, Premiere Pro",
+        "descriptionEn": ""
+      },
+      {
+        "id": "cv-film-memory",
+        "section": "films",
+        "period": "2026.12",
+        "titleKo": "The Memory Room",
+        "titleEn": "The Memory Room",
+        "descriptionKo": "20초",
+        "descriptionEn": "20 seconds"
+      },
+      {
+        "id": "cv-film-introvert",
+        "section": "films",
+        "period": "2026.11",
+        "titleKo": "The Introvert Project",
+        "titleEn": "The Introvert Project",
+        "descriptionKo": "30초",
+        "descriptionEn": "30 seconds"
+      },
+      {
+        "id": "cv-ai-diffusion",
+        "section": "ai-tools",
+        "period": "Diffusion",
+        "titleKo": "Stable Diffusion, ControlNet, LoRA",
+        "titleEn": "Stable Diffusion, ControlNet, LoRA",
+        "descriptionKo": "",
+        "descriptionEn": ""
+      },
+      {
+        "id": "cv-ai-film",
+        "section": "ai-tools",
+        "period": "Image / Film",
+        "titleKo": "Higgsfield, Flux, D5 AI",
+        "titleEn": "Higgsfield, Flux, D5 AI",
+        "descriptionKo": "",
+        "descriptionEn": ""
+      },
+      {
+        "id": "cv-ai-agent",
+        "section": "ai-tools",
+        "period": "AI Agent",
+        "titleKo": "Claude Code, Codex",
+        "titleEn": "Claude Code, Codex",
+        "descriptionKo": "",
+        "descriptionEn": ""
+      },
+      {
+        "id": "cv-ai-mcp",
+        "section": "ai-tools",
+        "period": "MCP",
+        "titleKo": "Rhino, Blender, Figma",
+        "titleEn": "Rhino, Blender, Figma",
+        "descriptionKo": "",
+        "descriptionEn": ""
+      },
+      {
+        "id": "cv-ai-llm",
+        "section": "ai-tools",
+        "period": "LLM",
+        "titleKo": "Claude, ChatGPT, Gemini",
+        "titleEn": "Claude, ChatGPT, Gemini",
+        "descriptionKo": "",
         "descriptionEn": ""
       }
     ],
@@ -283,15 +346,15 @@
       "year": "2026",
       "locationKo": "알뜨르",
       "locationEn": "Sangmo-ri, Daejeong-eup, Seogwipo, Jeju, South Korea",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
       "summaryKo": "제주의 산담·퐁낭·올레를 공간으로 풀어내어, 걷고 머무는 일상 속에서 역사를 만나고 치유하는 살아있는 메모리얼을 제안합니다.",
       "summaryEn": "A living memorial that translates Jeju’s stone walls, village trees and paths into everyday spaces for encountering history, gathering and healing.",
-      "bodyKo": "일제강점기와 4·3 사건의 아픈 역사를 지닌 제주 대정읍, 평화대공원 내에 계획한 도서관이자 살아있는 메모리얼입니다. 하나의 기념비 대신 방문객이 직접 걷고 경험하는 세 개의 거점으로 기억의 공간을 구성했습니다.\n\n‘산담’에서 착안한 역사 아카이브는 신문을 모티프로 한 낮고 어두운 통로를 지나 사색의 정원으로 이어집니다. 개비온을 통과한 빛은 전시의 배경이 됩니다. ‘퐁낭’을 반영한 커뮤니티 거점은 나뭇잎 사이로 스며드는 빛을 닮은 지붕 아래 마을의 사랑방을 만듭니다. ‘올레’를 재해석한 리서치 거점에서는 나선형 통로를 따라 벽의 두께와 높이가 바뀌며 역사적 풍경이 점차 드러납니다.\n\n역사를 일회적인 관람의 대상이 아니라 일상과 함께 살아가는 기억으로 바라봅니다.\n\n유형: 5학년 졸업설계 프로젝트\n프로그램: 살아있는 메모리얼\n층수: 지상 1층",
-      "bodyEn": "Located within Jeju Peace Park in Daejeong, this library and living memorial responds to the histories of Japanese colonial rule and the Jeju April 3 Incident. Rather than a single monument, three dispersed nodes invite visitors to experience memory by walking and staying.\n\nThe historical archive draws on sandam, the stone walls around Jeju graves: a low, dark passage inspired by the sinmun opening leads to a contemplative garden, with light filtered through gabions forming a backdrop for exhibitions. The community node reinterprets the pongnang village tree, creating a shared meeting place beneath a roof of leaf-like filtered light. The research node draws on olle paths, gradually revealing the historical landscape as wall heights and thicknesses change along a spiral route.\n\nThe project treats history as a living part of everyday life and healing.\n\nType: Fifth-year graduation design project\nProgram: Living memorial\nFloors: One above ground",
+      "bodyKo": "일제강점기와 4·3 사건의 아픈 역사를 지닌 제주 대정읍, 평화대공원 내에 계획한 도서관이자 살아있는 메모리얼입니다. 하나의 기념비 대신 방문객이 직접 걷고 경험하는 세 개의 거점으로 기억의 공간을 구성했습니다.\n\n‘산담’에서 착안한 역사 아카이브는 신문을 모티프로 한 낮고 어두운 통로를 지나 사색의 정원으로 이어집니다. 개비온을 통과한 빛은 전시의 배경이 됩니다. ‘퐁낭’을 반영한 커뮤니티 거점은 나뭇잎 사이로 스며드는 빛을 닮은 지붕 아래 마을의 사랑방을 만듭니다. ‘올레’를 재해석한 리서치 거점에서는 나선형 통로를 따라 벽의 두께와 높이가 바뀌며 역사적 풍경이 점차 드러납니다.\n\n역사를 일회적인 관람의 대상이 아니라 일상과 함께 살아가는 기억으로 바라봅니다.\n\n유형: 5학년 졸업설계 프로젝트 (대한건축학회 학생작품전 우수상, 졸업설계작품 우수상)\n프로그램: 살아있는 메모리얼\n층수: 지상 1층",
+      "bodyEn": "Located within Jeju Peace Park in Daejeong, this library and living memorial responds to the histories of Japanese colonial rule and the Jeju April 3 Incident. Rather than a single monument, three dispersed nodes invite visitors to experience memory by walking and staying.\n\nThe historical archive draws on sandam, the stone walls around Jeju graves: a low, dark passage inspired by the sinmun opening leads to a contemplative garden, with light filtered through gabions forming a backdrop for exhibitions. The community node reinterprets the pongnang village tree, creating a shared meeting place beneath a roof of leaf-like filtered light. The research node draws on olle paths, gradually revealing the historical landscape as wall heights and thicknesses change along a spiral route.\n\nThe project treats history as a living part of everyday life and healing.\n\nType: Fifth-year graduation design project (Excellence Award, Architectural Institute of Korea Student Works Exhibition; Excellence Award, Graduation Design)\nProgram: Living memorial\nFloors: One above ground",
       "categoryIds": [
         "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
       ],
@@ -301,8 +364,8 @@
           "file": "341c3d6f-09a0-428a-b98d-a22f0e923ecd.png.webp",
           "width": 4000,
           "height": 1333,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "들판에 낮게 앉은 지붕과 격납고",
+          "altEn": "A low roof and aircraft hangars across the field"
         },
         {
           "id": "30ee9000-ef52-589e-aa64-e63377fd2ff1",
@@ -345,8 +408,8 @@
       "year": "2026",
       "locationKo": "도심 모퉁이 대지",
       "locationEn": "Urban corner site",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
@@ -365,6 +428,46 @@
           "height": 1866,
           "altKo": "정면 투시도",
           "altEn": "Front view"
+        },
+        {
+          "id": "2a10780e-f9e4-56bb-9bad-de8afb43babd",
+          "file": "d54e7168-5138-5903-b652-4b44f02039ce.png.webp",
+          "width": 4000,
+          "height": 3143,
+          "altKo": "배치도",
+          "altEn": "Site plan"
+        },
+        {
+          "id": "7a152621-81fb-5310-a704-faaaa4b62931",
+          "file": "d29516e6-7ac0-5aa4-951f-37766f8c7978.png.webp",
+          "width": 4000,
+          "height": 3071,
+          "altKo": "지하 1층 평면도: 로비",
+          "altEn": "Basement plan: lobby"
+        },
+        {
+          "id": "d41d8830-db0a-56b6-9e66-a9582650ce9d",
+          "file": "738a1ccb-7e0a-53b3-a510-49c476a10b14.png.webp",
+          "width": 4000,
+          "height": 3071,
+          "altKo": "1층 평면도: 길게 놓은 전시홀",
+          "altEn": "Ground floor plan: the exhibition hall laid lengthwise"
+        },
+        {
+          "id": "d65be450-a337-5c84-9f80-f30eb944727f",
+          "file": "736726f5-3173-5ab0-840a-ee88bf17ab5a.png.webp",
+          "width": 4000,
+          "height": 3071,
+          "altKo": "2층 평면도: 두 상자 사이의 카페",
+          "altEn": "Second floor plan: the café between the two boxes"
+        },
+        {
+          "id": "751db46b-bbf4-5073-83a1-d4581245c47d",
+          "file": "d11012e8-4619-5c02-b325-86178f4b694d.png.webp",
+          "width": 4000,
+          "height": 3071,
+          "altKo": "3층 평면도: 직각으로 걸친 음악홀",
+          "altEn": "Third floor plan: the music hall set at a right angle"
         },
         {
           "id": "46102042-4e4e-588a-8566-9fef396d4ee9",
@@ -407,8 +510,8 @@
       "year": "2026",
       "locationKo": "서울특별시, 가상 공간",
       "locationEn": "Seoul, South Korea, and virtual space",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "2인 팀, 개인 파트 ‘기억의 방’ 설계",
+      "roleEn": "Team of two; individual part: The Memory Room",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "https://youtu.be/468xp_-aXdU",
@@ -469,8 +572,8 @@
       "year": "2026",
       "locationKo": "가상 공간 (웹 3D)",
       "locationEn": "Virtual space (web 3D)",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업 (기획, 공간 설계, 웹 3D 구현, 도면)",
+      "roleEn": "Individual work (concept, spatial design, web 3D, drawings)",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "https://youtu.be/ggwR1BmDawQ",
@@ -523,8 +626,8 @@
       "year": "2023",
       "locationKo": "",
       "locationEn": "",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
@@ -601,8 +704,8 @@
       "year": "2026",
       "locationKo": "웹앱 (PWA)",
       "locationEn": "Web app (PWA)",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업 (기획, 구현, 운영)",
+      "roleEn": "Individual work (concept, development, operation)",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
@@ -647,15 +750,15 @@
       "year": "2025",
       "locationKo": "인도 뭄바이 데오나르 매립지 인근",
       "locationEn": "Near Deonar landfill, Mumbai, India",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
       "summaryKo": "뭄바이 데오나르 매립지와 쉬바지 나가르 사이에 위생·생활·회복의 공간을 겹쳐 놓은 통합위생센터를 제안합니다.",
       "summaryEn": "An integrated sanitation centre at the edge of Mumbai’s Deonar landfill, bringing spaces for cleansing, everyday life and recovery around a shared reservoir.",
-      "bodyKo": "뭄바이 데오나르 매립지 인근의 쉬바지 나가르 주민들은 폐기물 분류와 재활용품 수집·판매로 생계를 이어갑니다. 오염된 공기와 물, 유해 물질에 노출되어 있지만 식수·공중화장실·목욕 시설 등 기본적인 위생 기반시설은 부족합니다.\n\n매립지와 주거지의 경계에 통합위생센터인 Suvidha Centre를 계획했습니다. 인도의 전통적인 저수 공간이자 공공·종교적 장소인 Tank Ghat과, 계단을 뜻하는 Ghat을 층위로 확장한 Dhobi Ghat에서 공간의 실마리를 찾았습니다.\n\n프로그램은 ‘정결의 층’, ‘생활의 층’, ‘회복의 층’으로 구성됩니다. 주변 주택의 불규칙한 규모를 반영한 직육면체 매스가 중앙 저수조를 둘러싸고, 여러 루프형 동선이 각 층을 연결합니다.\n\n유형: 4학년 도시설계 프로젝트\n프로그램: 통합위생센터, 종교시설\n층수: 지하 1층, 지상 3층",
-      "bodyEn": "Residents of Shivaji Nagar near Mumbai’s Deonar landfill make their livelihoods by sorting waste and collecting recyclable materials. While exposed to polluted air, water and hazardous substances, they lack basic infrastructure such as drinking water, public toilets and bathing facilities.\n\nThe proposed Suvidha Centre sits at the boundary between the landfill and the neighbourhood. Its spatial approach draws on the Tank Ghat as a reservoir and public and religious place, and on Dhobi Ghat’s interpretation of stepped layers.\n\nThe program is organised into layers of cleansing, daily life and recovery. Rectangular volumes reflecting the irregular scale of nearby homes surround a central reservoir, connected by multiple looping circulation routes.\n\nType: Fourth-year urban design project\nProgram: Integrated sanitation centre and religious facilities\nFloors: One basement and three above ground",
+      "bodyKo": "뭄바이 데오나르 매립지 인근의 쉬바지 나가르 주민들은 폐기물 분류와 재활용품 수집·판매로 생계를 이어갑니다. 오염된 공기와 물, 유해 물질에 노출되어 있지만 식수·공중화장실·목욕 시설 등 기본적인 위생 기반시설은 부족합니다.\n\n매립지와 주거지의 경계에 통합위생센터인 Suvidha Centre를 계획했습니다. 인도의 전통적인 저수 공간이자 공공·종교적 장소인 Tank Ghat과, 계단을 뜻하는 Ghat을 층위로 확장한 Dhobi Ghat에서 공간의 실마리를 찾았습니다.\n\n프로그램은 ‘정결의 층’, ‘생활의 층’, ‘회복의 층’으로 구성됩니다. 주변 주택의 불규칙한 규모를 반영한 직육면체 매스가 중앙 저수조를 둘러싸고, 여러 루프형 동선이 각 층을 연결합니다.\n\n유형: 4학년 도시설계 프로젝트 (우수작품 선정)\n프로그램: 통합위생센터, 종교시설\n층수: 지하 1층, 지상 3층",
+      "bodyEn": "Residents of Shivaji Nagar near Mumbai’s Deonar landfill make their livelihoods by sorting waste and collecting recyclable materials. While exposed to polluted air, water and hazardous substances, they lack basic infrastructure such as drinking water, public toilets and bathing facilities.\n\nThe proposed Suvidha Centre sits at the boundary between the landfill and the neighbourhood. Its spatial approach draws on the Tank Ghat as a reservoir and public and religious place, and on Dhobi Ghat’s interpretation of stepped layers.\n\nThe program is organised into layers of cleansing, daily life and recovery. Rectangular volumes reflecting the irregular scale of nearby homes surround a central reservoir, connected by multiple looping circulation routes.\n\nType: Fourth-year urban design project (selected as outstanding work)\nProgram: Integrated sanitation centre and religious facilities\nFloors: One basement and three above ground",
       "categoryIds": [
         "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
       ],
@@ -665,16 +768,16 @@
           "file": "843fdc8f-6da0-48e8-92c6-5daa159f0784.jpg.webp",
           "width": 2400,
           "height": 1792,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "중앙 저수조를 둘러싼 계단과 매스",
+          "altEn": "Steps and brick volumes around the central tank"
         },
         {
           "id": "28c867ca-b7de-4045-8e7d-fb8e8f220f6f",
           "file": "2e51f6ac-0937-491c-a2e0-c1f1c68353e5.jpg.webp",
           "width": 2464,
           "height": 1728,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "매립지와 주거지의 경계에 놓인 위생센터",
+          "altEn": "The centre between the landfill and the settlement"
         },
         {
           "id": "80b9d304-f2da-58be-a934-6041fd070961",
@@ -725,8 +828,8 @@
       "year": "2024",
       "locationKo": "강원특별자치도 속초시 교동 779-18",
       "locationEn": "779-18 Gyo-dong, Sokcho, Gangwon, South Korea",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
@@ -743,40 +846,48 @@
           "file": "7c5c681c-81c3-4fa7-b0d0-3b3d49b4e29f.png.webp",
           "width": 1672,
           "height": 941,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "발코니가 층층이 놓인 정면",
+          "altEn": "Front with stacked balconies"
         },
         {
           "id": "609457db-991f-4465-b43a-1e658d184c64",
           "file": "759923fe-0d54-485f-af85-dcc0f871dadc.png.webp",
           "width": 1672,
           "height": 941,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "발코니로 열린 복층 세대",
+          "altEn": "Duplex units opening onto balconies"
         },
         {
           "id": "a657043a-abe0-4e49-8191-01d0ad82723e",
           "file": "53c78821-c6ec-46a8-b1ea-9547470ba7ba.png.webp",
           "width": 1672,
           "height": 941,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "건물을 가로지르는 복도",
+          "altEn": "Shared walkway through the building"
         },
         {
           "id": "00954a32-6d63-4930-8938-e8fa65d00fbf",
           "file": "96ebefee-6466-48ca-82f6-ce5ec092c13c.png.webp",
           "width": 1672,
           "height": 941,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "건물 아래로 열린 통로",
+          "altEn": "Open passage beneath the building"
         },
         {
           "id": "3b7d2b9f-c27b-463f-82db-27dfc73b281c",
           "file": "89309a3c-7f31-4b55-95c1-73632b34ca6e.png.webp",
           "width": 1672,
           "height": 941,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "언덕 앞에 놓인 모형",
+          "altEn": "Model set against the hill"
+        },
+        {
+          "id": "b616fd04-12c5-54d3-ad6f-505b51d33246",
+          "file": "774ba75f-0982-5972-b936-90a0d822e048.png.webp",
+          "width": 2568,
+          "height": 1536,
+          "altKo": "단면투시도",
+          "altEn": "Section perspective"
         },
         {
           "id": "32afcb68-2d82-5730-85af-b51e8e3cbb16",
@@ -803,15 +914,15 @@
       "year": "2024",
       "locationKo": "서울특별시 서대문구 대현동 11-1",
       "locationEn": "11-1 Daehyeon-dong, Seodaemun-gu, Seoul, South Korea",
-      "roleKo": "",
-      "roleEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
       "summaryKo": "중앙도서관과 캠퍼스를 잇는 길 위에 열람·전시·강연의 공간을 중첩한 이화여자대학교 도서관 프로젝트입니다.",
       "summaryEn": "A library connector linking Ewha’s central library with the campus, combining reading, exhibitions and lectures along a shared circulation spine.",
-      "bodyKo": "중앙도서관과 캠퍼스의 주요 건물을 연결하는 커넥터로서 도서관을 제안합니다. 중심축을 이루는 장방형 매스를 열람실이 담긴 판형 매스가 관통합니다. 판형 매스 안에는 조용한 일반열람실을, 바깥에는 자유로운 분위기의 개방형 열람실을 배치했습니다.\n\n중앙 계단은 층을 연결하는 통로이면서 열람·전시·강연이 이루어지는 복합 공간입니다. 지하층은 층고의 변화로 다양한 공간감을 만들고, 1층의 주출입구에서 시작한 중앙 계단은 3층까지 이어집니다.\n\n2층은 개방형 학습실과 일반 학습실로 구성하며 경사지와 연결되는 부출입구를 두어 접근성을 높였습니다. 개방형 열람실에서 중앙 계단을 내려다볼 수 있고, 3층은 계단을 통해 4층 옥상정원으로 이어집니다.\n\n유형: 3학년 도서관 프로젝트\n프로그램: 도서관\n층수: 지하 1층, 지상 3층",
-      "bodyEn": "The library is conceived as a connector between the central library and major campus buildings. Plate-like reading-room volumes intersect a long rectangular spine. Quiet enclosed reading rooms occupy their interiors, while open reading areas create a more informal atmosphere outside them.\n\nA central stair connects the floors while accommodating reading, exhibitions and lectures. Changing ceiling heights shape the basement; from the main entrance on the first floor, the stair continues to the third floor.\n\nThe second floor combines open and enclosed study spaces with an additional entrance from the slope, improving access. Open reading areas overlook the central stair, and the third floor connects by stairs to a rooftop garden on the fourth level.\n\nType: Third-year library project\nProgram: Library\nFloors: One basement and three above ground",
+      "bodyKo": "중앙도서관과 캠퍼스의 주요 건물을 연결하는 커넥터로서 도서관을 제안합니다. 중심축을 이루는 장방형 매스를 열람실이 담긴 판형 매스가 관통합니다. 판형 매스 안에는 조용한 일반열람실을, 바깥에는 자유로운 분위기의 개방형 열람실을 배치했습니다.\n\n중앙 계단은 층을 연결하는 통로이면서 열람·전시·강연이 이루어지는 복합 공간입니다. 지하층은 층고의 변화로 다양한 공간감을 만들고, 1층의 주출입구에서 시작한 중앙 계단은 3층까지 이어집니다.\n\n2층은 개방형 학습실과 일반 학습실로 구성하며 경사지와 연결되는 부출입구를 두어 접근성을 높였습니다. 개방형 열람실에서 중앙 계단을 내려다볼 수 있고, 3층은 계단을 통해 4층 옥상정원으로 이어집니다.\n\n유형: 3학년 도서관 프로젝트 (우수작품 선정)\n프로그램: 도서관\n층수: 지하 1층, 지상 3층",
+      "bodyEn": "The library is conceived as a connector between the central library and major campus buildings. Plate-like reading-room volumes intersect a long rectangular spine. Quiet enclosed reading rooms occupy their interiors, while open reading areas create a more informal atmosphere outside them.\n\nA central stair connects the floors while accommodating reading, exhibitions and lectures. Changing ceiling heights shape the basement; from the main entrance on the first floor, the stair continues to the third floor.\n\nThe second floor combines open and enclosed study spaces with an additional entrance from the slope, improving access. Open reading areas overlook the central stair, and the third floor connects by stairs to a rooftop garden on the fourth level.\n\nType: Third-year library project (selected as outstanding work)\nProgram: Library\nFloors: One basement and three above ground",
       "categoryIds": [
         "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
       ],
@@ -821,16 +932,16 @@
           "file": "8870b0fd-f2c0-4dd9-b06e-7a2c86dc766d.png.webp",
           "width": 1920,
           "height": 1080,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "열람과 강연이 함께 일어나는 중앙 계단",
+          "altEn": "The central stair, for reading and lectures"
         },
         {
           "id": "bfa56e1a-9164-47ab-ade7-5d5bd70699e9",
           "file": "11d1b23d-8657-459c-b722-b15a7bae4aca.png.webp",
           "width": 1920,
           "height": 1080,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "빛이 걸러져 드는 개방형 열람실",
+          "altEn": "Open reading room behind the screen façade"
         },
         {
           "id": "f07c8e6b-a01e-5862-a6dc-a630ceffcdc2",
@@ -839,6 +950,30 @@
           "height": 2544,
           "altKo": "중앙 계단 단면투시도",
           "altEn": "Section perspective through the central stair"
+        },
+        {
+          "id": "f418e83d-2575-5816-9f58-859a293b910a",
+          "file": "987288f9-77b4-563a-a0cb-f7028180a6e9.png.webp",
+          "width": 4000,
+          "height": 1273,
+          "altKo": "A-A′, B-B′ 단면도",
+          "altEn": "Sections A–A′ and B–B′"
+        },
+        {
+          "id": "b30d10de-b679-548e-bff6-629ff28b6bfe",
+          "file": "e85c90a5-7ddc-5887-928c-22b859c537a0.png.webp",
+          "width": 4000,
+          "height": 2731,
+          "altKo": "지하 1층–3층 평면도",
+          "altEn": "Plans, basement to third floor"
+        },
+        {
+          "id": "81d39827-c4eb-5215-a188-296e4b69505a",
+          "file": "295cadc6-084d-5488-957e-0b05a86f3fe2.png.webp",
+          "width": 4000,
+          "height": 2445,
+          "altKo": "위와 아래에서 본 내부 공간",
+          "altEn": "Interior space seen from above and below"
         }
       ]
     },
@@ -867,24 +1002,24 @@
           "file": "c37d2c32-b10b-4b90-a561-c628e4e04fdc.jpg.webp",
           "width": 3200,
           "height": 2400,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "네 시설을 함께 놓은 모형",
+          "altEn": "Model of the four facilities"
         },
         {
           "id": "f544c4ee-7c92-4fa3-bf3f-dd776fc302f2",
           "file": "5691e202-af0d-48b2-9948-8afaa07164e1.jpg.webp",
           "width": 2400,
           "height": 3200,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "파종 시설 모형",
+          "altEn": "Model of the seedling tower"
         },
         {
           "id": "39aa1979-632c-4939-8fc4-d3e977224444",
           "file": "2847d7c2-1db0-4d11-b61e-1b57229c6348.jpg.webp",
           "width": 3200,
           "height": 2400,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "차양 시스템 모형",
+          "altEn": "Model of the shading system"
         },
         {
           "id": "761cd220-e98e-5c62-b41e-2eb592f37d4b",
@@ -921,6 +1056,210 @@
       ]
     },
     {
+      "id": "b56710be-b354-53f7-90eb-541016a4c9b6",
+      "titleKo": "언덕 위 미술관: 로비를 도는 전시 길",
+      "titleEn": "Hillside Museum",
+      "year": "2023",
+      "locationKo": "",
+      "locationEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
+      "mediumKo": "",
+      "mediumEn": "",
+      "videoUrl": "",
+      "summaryKo": "경사지에 세 개의 볼륨을 어긋나게 쌓고, 두 전시실을 로비를 한 바퀴 도는 길로 이은 미술관입니다.",
+      "summaryEn": "A museum of three offset volumes stacked on a slope, with two galleries joined by a route that circles the lobby.",
+      "bodyKo": "북쪽이 높은 경사지에 세 개의 볼륨을 어긋나게 쌓았습니다. 1층은 북쪽을 땅에 기대고 남쪽의 수공간을 향해 열립니다. 한 층 높은 북쪽에는 주차장과 부출입구, 수장고로 이어지는 반입구를 두어 관람객의 길과 작품의 길을 나누었습니다.\n\n로비는 두 층 높이로 열려 있습니다. 2층에서는 두 전시실과 휴게 공간이 다리로 이어져, 로비를 내려다보며 한 바퀴 돌아볼 수 있습니다.\n\n로비 앞의 길은 동쪽 야외 조각 공원 앞에서 방향을 바꾼 뒤, 세 단으로 나뉜 수공간을 따라 완만한 경사로로 카페 테라스까지 내려갑니다. 3층에는 연구실과 함께 야외 전시를 여는 옥상정원을 두었습니다.\n\n유형: 2학년 미술관 프로젝트 (우수작품 선정)\n프로그램: 미술관\n층수: 지상 3층",
+      "bodyEn": "Three offset volumes are stacked on a slope that rises to the north. The ground floor leans into the hill on its north side and opens south towards the pools. One level up, the north side holds the parking, a secondary entrance and the loading door to the art store, keeping the visitors’ route apart from the artworks’.\n\nThe lobby is open through two storeys. On the second floor, bridges connect the two galleries and a lounge, so visitors can walk a full loop while looking down into the lobby.\n\nThe path in front of the lobby turns at the outdoor sculpture park in the east, then follows three stepped pools down a gentle ramp to the café terrace. The third floor combines research offices with a roof garden for outdoor exhibitions.\n\nType: Second-year museum project (selected as outstanding work)\nProgram: Museum\nFloors: Three above ground",
+      "categoryIds": [
+        "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
+      ],
+      "images": [
+        {
+          "id": "1d229e26-72de-597a-8b99-45344c5081e8",
+          "file": "9dff5c06-16d3-5ce1-b2b8-c049f744d518.png.webp",
+          "width": 3840,
+          "height": 2160,
+          "altKo": "남측 입면도",
+          "altEn": "South elevation"
+        },
+        {
+          "id": "19a88a28-9648-5462-8677-e0d710d4ac76",
+          "file": "25b93456-5c9c-5edb-917c-49f21787eab9.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "경사지에 쌓은 세 개의 볼륨",
+          "altEn": "Three volumes stacked on the slope"
+        },
+        {
+          "id": "d1fdc2f3-5d5b-51bf-925c-8d785054a2fb",
+          "file": "fad6e516-87b2-5597-b7ad-9067cfaf8814.png.webp",
+          "width": 4000,
+          "height": 2828,
+          "altKo": "A-A′ 단면투시도",
+          "altEn": "Section perspective A–A′"
+        },
+        {
+          "id": "3696b4d7-a02c-52d7-9a84-5404c24d0f9c",
+          "file": "f2e547a8-71fa-50fd-81fb-f85b903ce9cd.png.webp",
+          "width": 4000,
+          "height": 2828,
+          "altKo": "B-B′ 단면투시도",
+          "altEn": "Section perspective B–B′"
+        },
+        {
+          "id": "8d846732-6b7b-5872-a525-2e2915020a04",
+          "file": "c4d2958f-232f-59fe-a936-59fc55f0314f.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "두 층 높이로 열린 로비",
+          "altEn": "Double-height lobby"
+        },
+        {
+          "id": "d18c57f8-4a47-526d-b166-cab6de3df50a",
+          "file": "984e5445-1906-590d-a0de-914785e6f0b2.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "안내데스크와 조각이 놓인 입구 홀",
+          "altEn": "Entrance hall with sculpture"
+        },
+        {
+          "id": "d5446051-0722-51f9-a8ce-a2c080fc3de5",
+          "file": "ee655a0c-e352-5451-be6e-76c3e30a3539.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "수공간과 로비 사이의 길",
+          "altEn": "Path between the pools and the lobby"
+        },
+        {
+          "id": "02ad8b85-805d-53fd-8602-ad2956490007",
+          "file": "26b3ee00-f57b-5378-a3f7-97f7c6e5e2b9.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "수공간을 바라보는 카페 테라스",
+          "altEn": "Café terrace facing the pools"
+        },
+        {
+          "id": "cb33fef9-e1aa-55d4-8f5d-de864773fe6a",
+          "file": "946231cb-301f-5857-bbef-b69c258f876a.png.webp",
+          "width": 4000,
+          "height": 3135,
+          "altKo": "1층 평면도",
+          "altEn": "Ground floor plan"
+        },
+        {
+          "id": "c257474c-9bc6-55fd-a60a-35550c510158",
+          "file": "9d7f5748-7d1e-517c-9077-ec2e2879b942.png.webp",
+          "width": 4000,
+          "height": 3135,
+          "altKo": "2층 평면도",
+          "altEn": "Second floor plan"
+        },
+        {
+          "id": "54821ac3-7514-52d8-b2f2-812ae1070322",
+          "file": "d7ff332c-9978-5e3b-ad09-8f805c849a5a.png.webp",
+          "width": 4000,
+          "height": 3135,
+          "altKo": "3층 평면도",
+          "altEn": "Third floor plan"
+        },
+        {
+          "id": "e2df99d5-6c46-52c7-ae51-49b0c843f49e",
+          "file": "a5f2708b-078c-5436-b0eb-b2ff0147ae4c.png.webp",
+          "width": 4000,
+          "height": 2728,
+          "altKo": "모형",
+          "altEn": "Physical model"
+        },
+        {
+          "id": "10837af9-1b3a-50ca-8b59-c6d83294242a",
+          "file": "283c01de-9bf0-5194-9328-1b5087156852.png.webp",
+          "width": 4000,
+          "height": 1044,
+          "altKo": "층별 모형: 1층, 2층, 지붕",
+          "altEn": "Model by level: ground floor, second floor, roof"
+        }
+      ]
+    },
+    {
+      "id": "ce439c75-7fc0-5f2e-8ea3-763debde4fc1",
+      "titleKo": "밤 파빌리온: 밤송이가 열리는 순간",
+      "titleEn": "Chestnut Pavilion",
+      "year": "2023",
+      "locationKo": "",
+      "locationEn": "",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
+      "mediumKo": "",
+      "mediumEn": "",
+      "videoUrl": "",
+      "summaryKo": "밤송이가 벌어지는 모습을 네 방향의 계단과 가는 나무 기둥으로 옮긴 지름 5.6m의 목재 파빌리온입니다.",
+      "summaryEn": "A 5.6-metre timber pavilion that turns an opening chestnut burr into stairs on four sides and slender wooden posts.",
+      "bodyKo": "밤송이의 모양을 원과 곡선으로 추상화하고, 거기서 뽑은 선으로 지상과 지하의 평면을 만들었습니다. 높이가 서로 다른 계단이 네 방향에 놓여 밤송이가 조금씩 열리는 과정을 보여줍니다.\n\n지하 공간의 천장이 지상 계단의 바닥이 되면서 전체가 밤송이처럼 둥근 형태를 이룹니다. 땅을 세 단 파 내려간 안쪽에서는 둘러앉아 쉬고, 바깥 계단에서는 오르거나 걸터앉을 수 있습니다.\n\n계단을 따라 촘촘히 세운 가는 나무 기둥은 난간이자 밤송이의 가시입니다.\n\n유형: 디자인과표현2 수업 프로젝트\n프로그램: 휴식·상업 공간\n층수: 지하 1층, 지상 1층",
+      "bodyEn": "The shape of a chestnut burr is abstracted into circles and curves, and lines drawn from them form the plans above and below ground. Stairs of different heights face four directions, showing the burr opening step by step.\n\nThe ceiling of the sunken space becomes the floor of the stairs above, giving the whole a rounded, burr-like form. Inside, three steps cut into the ground offer a place to sit together; outside, the stairs invite people to climb or perch.\n\nSlender wooden posts set closely along the stairs serve as both the balustrade and the spines of the burr.\n\nType: Coursework, Design and Expression 2\nProgram: Resting and retail space\nFloors: One below and one above ground",
+      "categoryIds": [
+        "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
+      ],
+      "images": [
+        {
+          "id": "25308d52-17e4-5d15-acc8-ddeeaf5b8f2c",
+          "file": "f718a7cf-b6c5-5025-9ce2-c30767516e2f.png.webp",
+          "width": 2880,
+          "height": 1415,
+          "altKo": "지하의 둥근 쉼터",
+          "altEn": "Sunken circular seating"
+        },
+        {
+          "id": "ee7ccc74-915f-56a1-a277-2a284c824bdf",
+          "file": "c0a6acd8-633d-5851-b15f-be7531b7b3ec.png.webp",
+          "width": 2880,
+          "height": 1415,
+          "altKo": "잔디 위의 파빌리온",
+          "altEn": "The pavilion on the lawn"
+        },
+        {
+          "id": "04505d96-5677-52c7-9973-2cd2f270bdce",
+          "file": "9f6e0441-977d-5eee-b029-352cf0fc428c.png.webp",
+          "width": 4000,
+          "height": 1095,
+          "altKo": "밤송이에서 평면까지의 형태 전개",
+          "altEn": "From chestnut burr to plan"
+        },
+        {
+          "id": "e179e5ef-cac7-5fc9-8e6b-f0aeceea86e2",
+          "file": "01aab946-151c-5853-8bd9-be7aebd6b9df.png.webp",
+          "width": 4000,
+          "height": 2150,
+          "altKo": "지하와 1층 평면도",
+          "altEn": "Lower and ground level plans"
+        },
+        {
+          "id": "d047c391-f8af-5dbb-962e-66266f143403",
+          "file": "0a60e3ab-5691-572a-a441-9d9cb0808785.png.webp",
+          "width": 4000,
+          "height": 1445,
+          "altKo": "정면도와 측면도",
+          "altEn": "Front and side elevations"
+        },
+        {
+          "id": "ed117f9a-0663-5bc7-9d61-d17f051ec516",
+          "file": "f1b5a365-0fd8-5be9-97ce-0c3e41e72c6c.png.webp",
+          "width": 4000,
+          "height": 1292,
+          "altKo": "A-A′, B-B′ 단면도",
+          "altEn": "Sections A–A′ and B–B′"
+        },
+        {
+          "id": "962b786f-fe8c-5922-8a73-472c9bcedb1f",
+          "file": "b21372bc-7fe3-5fc2-94d3-7beedc3508d1.png.webp",
+          "width": 2880,
+          "height": 1415,
+          "altKo": "해 질 무렵의 공원",
+          "altEn": "The park at dusk"
+        }
+      ]
+    },
+    {
       "id": "47717bbd-4dfa-40c5-a954-c2d322cd5c1e",
       "titleKo": "어반랜드스케이프",
       "titleEn": "Urban Landscape",
@@ -945,8 +1284,16 @@
           "file": "1d25240f-a71f-4f61-aba5-007af02bafc7.png.webp",
           "width": 2560,
           "height": 1440,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "화초로 둘러싸인 선큰 광장",
+          "altEn": "Sunken plaza framed by planting"
+        },
+        {
+          "id": "e0ace020-647d-517a-86de-e364fb68940d",
+          "file": "08be7eb0-788f-58cd-aa9c-4560f2e5d467.png.webp",
+          "width": 2560,
+          "height": 1721,
+          "altKo": "위에서 본 배치",
+          "altEn": "Site layout from above"
         }
       ]
     },
@@ -955,17 +1302,17 @@
       "titleKo": "메모리얼",
       "titleEn": "Memorial",
       "year": "2025",
-      "locationKo": "",
-      "locationEn": "",
-      "roleKo": "",
-      "roleEn": "",
+      "locationKo": "전라남도 목포시 금동1가 2-5",
+      "locationEn": "2-5 Geum-dong 1-ga, Mokpo-si, Jeollanam-do",
+      "roleKo": "개인 작업",
+      "roleEn": "Individual work",
       "mediumKo": "",
       "mediumEn": "",
       "videoUrl": "",
       "summaryKo": "",
       "summaryEn": "",
-      "bodyKo": "",
-      "bodyEn": "",
+      "bodyKo": "유형: 4학년 메모리얼 프로젝트\n프로그램: 기념관 (전시실, 소리 아카이브, 도서관, 아틀리에)\n층수: 지하 2층, 지상 3층",
+      "bodyEn": "Type: Fourth-year memorial project\nProgram: Memorial hall (galleries, sound archive, library, atelier)\nFloors: Two below ground, three above ground",
       "categoryIds": [
         "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
       ],
@@ -975,16 +1322,96 @@
           "file": "b39da70e-de22-4395-ac24-2686aa5830f4.jpg.webp",
           "width": 3200,
           "height": 2400,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "거친 결을 살린 외벽 모형",
+          "altEn": "Model of the rough, layered outer wall"
         },
         {
           "id": "728300f5-184c-4ce6-9732-3dba0d4f1610",
           "file": "bf78dac3-acff-4c9d-84aa-dfe99b2e3951.jpg.webp",
           "width": 3200,
           "height": 1802,
-          "altKo": "",
-          "altEn": ""
+          "altKo": "두 개의 빛우물을 보여주는 단면 모형",
+          "altEn": "Section model with two light shafts"
+        },
+        {
+          "id": "d535a12e-698f-56af-9997-3bac798fb65e",
+          "file": "3a4c15da-9c0e-5b8b-855f-a1d8bd9ceea2.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "A-A′ 단면도: 지하 전시실까지 내려오는 빛우물",
+          "altEn": "Section A–A′: light shafts reaching the underground gallery"
+        },
+        {
+          "id": "c685d9c1-94d9-5704-b6e6-dc4059e30e27",
+          "file": "f64f159f-a001-5898-8958-ca9420d5fd90.png.webp",
+          "width": 4000,
+          "height": 2829,
+          "altKo": "B-B′ 단면도: 다섯 층을 관통하는 두 개의 빛우물",
+          "altEn": "Section B–B′: two light shafts through five levels"
+        },
+        {
+          "id": "32c17dd7-184f-5d8e-84ec-d276cc42626e",
+          "file": "d8eec796-6241-546b-8d88-15e75b39b71f.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "배치도",
+          "altEn": "Site plan"
+        },
+        {
+          "id": "7492e6a6-c3f8-5e13-8e3c-cfa13a2795bd",
+          "file": "a1c41624-77b7-522e-b349-9573aaecb3c9.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "지하 2층 평면도: 전시실",
+          "altEn": "Basement 2 plan: gallery"
+        },
+        {
+          "id": "ab7fec95-d8d9-5a38-ad53-61cd66bc0a25",
+          "file": "0ada8555-0909-5ffe-96e4-06e7335d7241.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "지하 1층 평면도: 소리 아카이브와 전시실",
+          "altEn": "Basement 1 plan: sound archive and gallery"
+        },
+        {
+          "id": "898f8446-c524-52b7-84d0-f1adec866549",
+          "file": "3b7d9eea-a96a-5b8b-8977-d070b8d40e74.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "1층 평면도: 도서관, 카페, 어린이 미술 교실",
+          "altEn": "Ground floor plan: library, café and children’s art classroom"
+        },
+        {
+          "id": "2e4ad66e-ca8b-56aa-8cb7-2cbd69eecc97",
+          "file": "d28679cd-6e95-54be-adf4-00167ba227c4.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "2층 평면도: 오픈 아틀리에",
+          "altEn": "Second floor plan: open atelier"
+        },
+        {
+          "id": "7a177687-f170-502a-9ce8-24b16bfaa56e",
+          "file": "3810d2c7-e68c-53dd-822d-903dd8419376.png.webp",
+          "width": 4000,
+          "height": 2826,
+          "altKo": "3층 평면도: 사무실과 다목적실",
+          "altEn": "Third floor plan: offices and multipurpose room"
+        },
+        {
+          "id": "8c5fb042-4a9a-5289-9c75-a7174d5c0143",
+          "file": "f24f8dbe-a241-51f8-ba7b-554c5c880e26.png.webp",
+          "width": 4000,
+          "height": 2829,
+          "altKo": "입면도",
+          "altEn": "Elevation"
+        },
+        {
+          "id": "e5d3857b-d754-5706-be33-9e70d6cd458e",
+          "file": "6ed00740-a5f1-5bf2-ab24-66c8d3723e8a.png.webp",
+          "width": 4000,
+          "height": 2829,
+          "altKo": "외벽과 빛우물의 상세 입단면도",
+          "altEn": "Detail elevation and section: outer wall and light shaft"
         }
       ]
     }
