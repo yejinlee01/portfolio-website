@@ -132,3 +132,6 @@
 .detail-copy dl>div{grid-template-columns:72px 1fr;gap:12px}
 .detail-copy dd{overflow-wrap:anywhere}
 .detail-copy .detail-body{margin:0 0 22px;font-size:14px;line-height:1.85;color:#383838;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+
+/* Phones: first image, then the title, facts and text, then the other images. */
+@media(max-width:699px){.detail-layout>.detail-images{display:contents}.detail-images>:first-child{order:-2}.detail-layout>.detail-copy{order:-1}}
