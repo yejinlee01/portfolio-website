@@ -1334,6 +1334,38 @@
           "altEn": "Section model with two light shafts"
         },
         {
+          "id": "7c190b30-35dd-5672-8da1-44a1e0ad7c4e",
+          "file": "301a6c17-5ba4-594a-9d64-5a666d6fd4d1.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "앞마당에서 내려오는 가장 큰 빛우물",
+          "altEn": "The largest light shaft, falling from the front yard"
+        },
+        {
+          "id": "fec0ebd3-5fcf-5438-9e82-acd5bd1eecb7",
+          "file": "207e2e3a-d9a2-5256-8cbb-8c0dd46c6aa0.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "빛이 닿는 자리를 둥글게 낮춘 바닥",
+          "altEn": "The floor lowered in a circle beneath the light"
+        },
+        {
+          "id": "309b1f50-67e7-5406-ba61-e22ffaebb2f5",
+          "file": "e7c7a4a5-5240-5534-8538-4a1d47cb495b.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "한 단 낮은 전시실로 내려가는 계단",
+          "altEn": "Steps down to the lower part of the gallery"
+        },
+        {
+          "id": "7c8888f7-5088-5dc5-b295-558f9f1d1b82",
+          "file": "408ff20a-8578-5596-b344-5a787aef7843.png.webp",
+          "width": 1920,
+          "height": 1080,
+          "altKo": "지하 1층을 지나는 빛우물",
+          "altEn": "A light shaft passing through the first basement level"
+        },
+        {
           "id": "d535a12e-698f-56af-9997-3bac798fb65e",
           "file": "3a4c15da-9c0e-5b8b-855f-a1d8bd9ceea2.png.webp",
           "width": 4000,
