@@ -16,6 +16,8 @@ Next.js로 만든 정적 사이트입니다. `main`에 올리면 GitHub Pages에
 
 `width`와 `height`에는 큰 이미지의 크기를 적습니다. 메인 지도의 사진 틀이 이 비율을 따릅니다.
 
+메인 화면에는 `settings.landingImages`에 적은 이미지만 보입니다. 이미지의 `id`를 적고, 자리는 `app/landing-map.tsx`의 `POSITIONS`에서 같은 순서로 정합니다.
+
 ## 실행
 
 ```

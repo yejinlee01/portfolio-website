@@ -242,7 +242,16 @@
         "descriptionEn": ""
       }
     ],
-    "profileLinks": []
+    "profileLinks": [],
+    "landingImages": [
+      "f6e9b5cc-c561-417b-9d67-2f5824225f5f",
+      "047e7e97-9fc1-5202-abf2-d847d6d958a0",
+      "f1e60f67-cda7-4d4d-b5b2-597c41a3b641",
+      "401e5dd7-0871-4e87-966a-af049649b914",
+      "17b84dad-905c-47e1-a8ad-5cae89ca7cf8",
+      "8f1e1506-8ca0-4593-9041-c94152c2c268",
+      "e05fb342-036b-5e37-ac59-508cfb7651c8"
+    ]
   },
   "categories": [
     {
@@ -261,9 +270,9 @@
       "nameEn": "Publication"
     },
     {
-      "id": "de9f27f9-ef42-4b23-88ba-35e7a2364111",
-      "nameKo": "리서치",
-      "nameEn": "Research"
+      "id": "27e93bee-a557-503f-8cf2-1966272c1a6a",
+      "nameKo": "앱",
+      "nameEn": "Application"
     }
   ],
   "projects": [
@@ -602,20 +611,20 @@
       "bodyKo": "여러 플랫폼과 사무소 홈페이지에 흩어진 건축 채용 정보를 하나의 데이터로 통합해 갱신하는 웹앱입니다. 건축 채용 공고는 게시 채널과 형식이 제각각이고 마감일이 표기되지 않은 경우도 많아, 탐색과 검증의 부담이 고스란히 지원자에게 돌아갑니다.\n\n이를 정보 구조의 문제로 정의하고 AI를 기획, 구현, 운영의 전 과정에 적용했습니다. ChatGPT로 요구사항을 프로토타이핑하고 Claude Code로 서비스를 고도화했으며, 예약 실행되는 AI 에이전트가 매일 아침 사무소 300여 곳의 채용 페이지를 조사합니다.\n\nAI의 누락과 오류를 통제하기 위해 원문에서 확인한 사실만 구조화된 데이터로 기록하고, 형식 검사와 백업을 거쳐야 반영되는 검증 체계를 설계했습니다. 코드를 직접 쓰는 대신 문제 정의와 판단 기준의 설계에 집중해, 매일 반복하던 탐색을 자동화된 데이터 파이프라인으로 전환했습니다.\n\nyejinlee01.github.io/arch-career-map\n\n유형: 개인 프로젝트\n프로그램: 건축 채용·진로 정보 플랫폼",
       "bodyEn": "Architecture Careers Map is a web app that brings job openings scattered across platforms and practice websites into one regularly updated set of data. Openings appear in different channels and formats, often without a deadline, leaving applicants to do all the searching and checking.\n\nThe project treats this as a problem of information structure and applies AI to planning, implementation and operation. Requirements were prototyped with ChatGPT and the service was developed with Claude Code. A scheduled AI agent checks the recruitment pages of around 300 practices every morning.\n\nTo control omissions and errors, only facts confirmed in the original posting are recorded as structured data, and updates go live only after format checks and a backup. By focusing on defining the problem and the criteria for judgement rather than writing code directly, the project turns a repetitive daily search into an automated data pipeline.\n\nyejinlee01.github.io/arch-career-map\n\nType: Individual project\nProgram: Architecture careers information platform",
       "categoryIds": [
-        "de9f27f9-ef42-4b23-88ba-35e7a2364111"
+        "27e93bee-a557-503f-8cf2-1966272c1a6a"
       ],
       "images": [
         {
-          "id": "691b2624-849e-541c-a7e4-f6101d97ccc5",
-          "file": "f40d334a-a1f5-52ec-9697-ca6ffb125bcf.png.webp",
-          "width": 2640,
-          "height": 2627,
+          "id": "46fafeb0-60ba-550e-af89-a9fe5bb95984",
+          "file": "75db5222-6b81-5db7-a7d8-31c906bb46d0.png.webp",
+          "width": 3200,
+          "height": 1800,
           "altKo": "채용 공고와 채용 달력",
           "altEn": "Job openings and calendar"
         },
         {
-          "id": "b746366b-a3e5-5d72-93bf-0b322ed4ae75",
-          "file": "ce831ef5-be9e-581f-a800-12f1bf2f40a6.png.webp",
+          "id": "9b5aec4f-8b30-5b38-8ba8-505ad34ab6ba",
+          "file": "10521a9a-7763-5f77-a254-372a2a683d6f.png.webp",
           "width": 3200,
           "height": 1999,
           "altKo": "채용 공고 목록",

@@ -13,7 +13,7 @@ export type ResumeEntry = { id: string; section: string; period: string; titleKo
 export type ProfileLink = { id: string; label: string; url: string };
 export type Settings = {
   siteTitle: string; footerKo: string; footerEn: string; aboutKo: string; aboutEn: string;
-  contactEmail: string; resumeEntries: ResumeEntry[]; profileLinks: ProfileLink[];
+  contactEmail: string; resumeEntries: ResumeEntry[]; profileLinks: ProfileLink[]; landingImages: string[];
 };
 
 export const archive: { settings: Settings; categories: Category[]; projects: Project[] } = content;

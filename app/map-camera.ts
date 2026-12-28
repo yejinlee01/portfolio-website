@@ -32,7 +32,6 @@ export function useMapCamera(stage: RefObject<HTMLElement | null>, world: RefObj
   const inertia = useRef<Point | null>(null);
   const motionAllowed = useRef(false);
   const sharpen = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
-  const [motion, setMotion] = useState(false);
   const [sceneBounds, setSceneBounds] = useState(() => boundsOf(frame.current, START, width, height, SCENE_MARGIN));
   const cached = useRef(sceneBounds);
 
@@ -124,7 +123,6 @@ export function useMapCamera(stage: RefObject<HTMLElement | null>, world: RefObj
     const preference = matchMedia("(prefers-reduced-motion: reduce)");
     const updateMotion = () => {
       motionAllowed.current = !preference.matches;
-      setMotion(motionAllowed.current);
     };
     updateMotion();
     preference.addEventListener("change", updateMotion);
@@ -140,7 +138,6 @@ export function useMapCamera(stage: RefObject<HTMLElement | null>, world: RefObj
 
   return {
     sceneBounds,
-    motion,
     current: () => ({ frame: frame.current, view: shown.current, scale: scaleOf(frame.current, shown.current, width, height) }),
     freeze: () => {
       if (pending.current !== null) cancelAnimationFrame(pending.current);

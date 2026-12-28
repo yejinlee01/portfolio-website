@@ -15,5 +15,8 @@ for (const project of projects) {
     for (const folder of ["copy-work", "map-thumbs", "map-thumbs-small"]) assert.ok(existsSync(at(`public/${folder}/${image.file}`)), `Missing ${folder}/${image.file}`);
   }
 }
+const imageIds = new Set(projects.flatMap((project) => project.images.map((image) => image.id)));
+unique(settings.landingImages, "landing image");
+for (const id of settings.landingImages) assert.ok(imageIds.has(id), `Unknown landing image: ${id}`);
 for (const url of [...settings.profileLinks.map((link) => link.url), ...projects.map((project) => project.videoUrl).filter(Boolean)]) assert.equal(new URL(url).protocol, "https:");
 console.log(`Content passed: ${projects.length} projects, ${projects.flatMap((project) => project.images).length} images.`);

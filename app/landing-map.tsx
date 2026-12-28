@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState, type PointerEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type PointerEvent } from "react";
 import type { Project } from "@/lib/archive";
 import { mapThumbnailUrl, smallThumbnailUrl } from "@/lib/media";
 import { projectPath, sitePath } from "@/lib/site-path";
@@ -8,45 +8,31 @@ import PortfolioHeader from "./portfolio-header";
 import MapProjectDetail, { type MapSelection } from "./map-project-detail";
 import MapImage from "./map-image";
 import { settleTiles, tileBox, type TileBox } from "./map-layout";
-import { mapCells, nearestCopy, occurrenceId, ripplingPath, type Point } from "./map-field";
+import { mapCells, occurrenceId, type Point } from "./map-field";
 import { useMapCamera } from "./map-camera";
 import "./landing-map.css";
 
 const WIDTH = 1440, HEIGHT = 820;
 const DRAG_GAIN = .5;
-const PALETTE = ["#bedbc5", "#d6cae3", "#e8dca9", "#c0cfdf", "#ead0ca", "#d7d2c8", "#c8d0e7", "#c3dcdc", "#e6cfdc", "#d9dcb4", "#e9d3b8"];
-const FOCUS_PALETTE = ["#568564", "#866899", "#a38839", "#547692", "#b2715f", "#84785f", "#6277a7", "#4f8585", "#a05c80", "#7d8544", "#a8743a"];
-// The first 24 positions interlock within HEIGHT; later ones need a taller repeat.
-const FIRST_SCREEN_TILES = 24;
+// One [centre x, centre y, size] per landing image, in the order of settings.landingImages.
 const POSITIONS = [
-  [251,105,128], [492,237,138], [740,266,104], [1059,226,126], [198,386,147],
-  [605,422,118], [1193,385,128], [101,151,82], [420,91,93], [808,94,121],
-  [1188,110,100], [1344,247,108], [363,476,93], [812,515,106], [1022,568,130],
-  [190,628,113], [530,659,95], [700,733,121], [1173,733,122], [301,776,108],
-  [1334,593,94], [963,774,89], [21,474,85], [59,740,94],
-  [160,925,118], [470,890,104], [690,925,124], [905,955,100], [1110,905,116],
-  [1310,860,102], [330,1050,126], [560,1095,108], [790,1120,114], [1010,1110,122],
-  [1230,1060,104], [90,1110,98],
+  [285,172,230], [765,140,186], [1200,190,186], [220,500,184],
+  [633,402,262], [1130,446,214], [806,656,218],
 ];
+const PERIOD = { width: 1560, height: 900, stagger: 330, columnDrop: 150 };
 type Tile = { project: Project; image?: Project["images"][number]; index: number } & TileBox;
 const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
 const tileId = (tile: Tile) => tile.image?.id ?? tile.project.id;
 
-function makeTiles(projects: Project[]) {
-  const ordered: { project: Project; image?: Project["images"][number]; index: number }[] = [];
-  for (let i = 0; i < Math.max(1, ...projects.map((project) => project.images.length)); i++) {
-    for (const project of projects) {
-      if (project.images[i] || (!i && !project.images.length)) ordered.push({ project, image: project.images[i], index: i });
-    }
-  }
-  return ordered.map((tile, i): Tile => {
-    const [x, y, size] = POSITIONS[i] ?? [170 + (i % 8) * 155, HEIGHT + 80 + Math.floor((i - POSITIONS.length) / 8) * 160, 108];
+function makeTiles(projects: Project[], imageIds: string[]) {
+  const chosen = imageIds.flatMap((id) => projects.flatMap((project) => project.images.flatMap((image, index) => image.id === id ? [{ project, image, index }] : [])));
+  return chosen.map((tile, i): Tile => {
+    const [x, y, size] = POSITIONS[i] ?? [200 + (i % 4) * 340, PERIOD.height + 90 + Math.floor((i - POSITIONS.length) / 4) * 260, 190];
     return { ...tile, x, y, ...tileBox(size, tile.image) };
   });
 }
 
-export default function LandingMap({ projects, title }: { projects: Project[]; title: string }) {
-  const graphId = useId();
+export default function LandingMap({ projects, imageIds, title }: { projects: Project[]; imageIds: string[]; title: string }) {
   const [lang, setLang] = useState<"ko" | "en">("ko");
   const [dragging, setDragging] = useState(false);
   const [hovered, setHovered] = useState<string | null>(null);
@@ -55,39 +41,17 @@ export default function LandingMap({ projects, title }: { projects: Project[]; t
   const stage = useRef<HTMLElement>(null);
   const world = useRef<HTMLDivElement>(null);
   const camera = useMapCamera(stage, world, WIDTH, HEIGHT);
-  const { sceneBounds, motion, zoom } = camera;
+  const { sceneBounds, zoom } = camera;
   const openedTile = useRef<HTMLAnchorElement>(null);
   const points = useRef(new Map<number, Point>());
   const gesture = useRef<{ start: Point; previous: Point; distance: number; moved: boolean; velocity: Point; lastTime: number } | null>(null);
   const ignoreClick = useRef(false);
   const { tiles, period } = useMemo(() => {
-    const placed = makeTiles(projects);
-    const period = {
-      width: WIDTH,
-      height: placed.length <= FIRST_SCREEN_TILES ? HEIGHT : Math.ceil(Math.max(...placed.map(tile => tile.y + tile.height / 2)) + 64),
-      stagger: 298,
-      columnDrop: 137,
-    };
+    const placed = makeTiles(projects, imageIds);
+    const period = { ...PERIOD, height: Math.max(PERIOD.height, Math.ceil(Math.max(0, ...placed.map(tile => tile.y + tile.height / 2)) + 64)) };
     return { tiles: settleTiles(placed, period), period };
-  }, [projects]);
-  const ties = useMemo(() => projects.flatMap((project, i) => {
-    const group = tiles.filter((tile) => tile.project.id === project.id);
-    const paletteIndex = i % PALETTE.length;
-    const color = PALETTE[paletteIndex], focusColor = FOCUS_PALETTE[paletteIndex];
-    const make = (a: Tile, endpoint: Point & { col: number; row: number }, seed: number, b?: Tile) => {
-      const first = ripplingPath(a, endpoint, seed, 0);
-      const frames = seed % 3 === 0 ? null : [first, ...[Math.PI / 2, Math.PI, 3 * Math.PI / 2].map(phase => ripplingPath(a, endpoint, seed, phase)), first].join(";");
-      return { id: tileId(b ?? a), projectId: project.id, a, b, endpoint, first, frames, seed, color, focusColor };
-    };
-    if (group.length < 2) return [];
-    return group.slice(1).map((tile, j) => make(group[j], nearestCopy(group[j], tile, period), i+j, tile));
-  }), [projects, tiles, period]);
+  }, [projects, imageIds]);
   const activeTile = dragging || selection ? null : hovered ?? focused;
-  const activeProject = selection?.project.id ?? sceneProject(activeTile);
-  function sceneProject(id: string | null) {
-    if (!id) return null;
-    return tiles.find(tile => id.endsWith(`/${tileId(tile)}`))?.project.id ?? null;
-  }
   const t = (ko: string, en: string) => lang === "ko" ? ko : en;
   const scene = useMemo(() => {
     const bounds = sceneBounds;
@@ -105,15 +69,8 @@ export default function LandingMap({ projects, title }: { projects: Project[]; t
       const id = tileId(instance.tile);
       if (instance.distance < (preferred.get(id)?.distance ?? Infinity)) preferred.set(id, instance);
     }
-    const edges = mapCells(bounds, period, period.width + 88, period.height + 88).flatMap(cell => ties.flatMap((tie, index) => {
-      const { a, b, endpoint } = tie;
-      if (!overlaps(cell.x + Math.min(a.x, endpoint.x), cell.y + Math.min(a.y, endpoint.y), cell.x + Math.max(a.x, endpoint.x), cell.y + Math.max(a.y, endpoint.y), 82)) return [];
-      return [{ tie, index, x: cell.x, y: cell.y, id: occurrenceId(cell.col, cell.row, tie.id),
-        aId: occurrenceId(cell.col, cell.row, tileId(a)),
-        bId: b ? occurrenceId(cell.col + endpoint.col, cell.row + endpoint.row, tileId(b)) : null }];
-    }));
-    return { instances, preferred, edges };
-  }, [sceneBounds, tiles, ties, period]);
+    return { instances, preferred };
+  }, [sceneBounds, tiles, period]);
 
   useEffect(() => {
     if (localStorage.getItem("archive-language") === "en") setLang("en");
@@ -221,15 +178,6 @@ export default function LandingMap({ projects, title }: { projects: Project[]; t
         }
       }}>
       <div className="map-world" ref={world} style={{ width: WIDTH, height: HEIGHT }}>
-        <svg className={`map-threads${activeProject ? " has-active" : ""}`} width={WIDTH} height={HEIGHT} aria-hidden="true">
-          <defs>{ties.map((tie, index) => <path id={`${graphId}-edge-${index}`} key={tie.id} d={tie.first}>
-            {motion && !selection && tie.frames && <animate attributeName="d" values={tie.frames} dur={`${9 + tie.seed % 5}s`} repeatCount="indefinite" />}
-          </path>)}</defs>
-          {scene.edges.map(({ tie, index, x, y, id }) => {
-            const highlighted = tie.projectId === activeProject;
-            return <use key={id} href={`#${graphId}-edge-${index}`} x={x} y={y} className={highlighted ? "is-active" : undefined} stroke={highlighted ? tie.focusColor : tie.color} />;
-          })}
-        </svg>
         {scene.instances.map((instance) => {
           const { tile, id, x, y } = instance;
           const name = t(tile.project.titleKo || tile.project.titleEn, tile.project.titleEn || tile.project.titleKo);
@@ -254,7 +202,7 @@ export default function LandingMap({ projects, title }: { projects: Project[]; t
       </div>
       {!tiles.length && <div className="map-empty"><p>{t("작품 지도를 준비하고 있습니다.","The works map is being prepared.")}</p><a href={sitePath("/works/")}>{t("작품 목록 보기","Browse projects")} ↗</a></div>}
     </main>
-    <footer className="map-footer"><div className="map-note"><p>{t("도면과 모형, 이미지로 공간을 만들어 가는 과정을 기록합니다. 이미지 사이의 선을 따라 작업을 탐색해 보세요.","Drawings, models and images trace the making of spaces. Follow the lines between images to explore the work.")}</p></div><div className="map-language" aria-label={t("언어","Language")}><button aria-pressed={lang==="ko"} onClick={() => language("ko")}>KO</button><span>/</span><button aria-pressed={lang==="en"} onClick={() => language("en")}>EN</button></div></footer>
+    <footer className="map-footer"><div className="map-note"><p>{t("도면과 모형, 이미지로 공간을 만들어 가는 과정을 기록합니다.","Drawings, models and images trace the making of spaces.")}</p><a href={sitePath("/works/")}>{t("전체 작업 보기","View all projects")} →</a></div><div className="map-language" aria-label={t("언어","Language")}><button aria-pressed={lang==="ko"} onClick={() => language("ko")}>KO</button><span>/</span><button aria-pressed={lang==="en"} onClick={() => language("en")}>EN</button></div></footer>
     {selection && <MapProjectDetail selection={selection} title={title} language={lang} onClose={closeDetail} />}
   </div>;
 }
