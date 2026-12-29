@@ -757,8 +757,8 @@
       "videoUrl": "",
       "summaryKo": "뭄바이 데오나르 매립지와 쉬바지 나가르 사이에 위생·생활·회복의 공간을 겹쳐 놓은 통합위생센터를 제안합니다.",
       "summaryEn": "An integrated sanitation centre at the edge of Mumbai’s Deonar landfill, bringing spaces for cleansing, everyday life and recovery around a shared reservoir.",
-      "bodyKo": "뭄바이 데오나르 매립지 인근의 쉬바지 나가르 주민들은 폐기물 분류와 재활용품 수집·판매로 생계를 이어갑니다. 오염된 공기와 물, 유해 물질에 노출되어 있지만 식수·공중화장실·목욕 시설 등 기본적인 위생 기반시설은 부족합니다.\n\n매립지와 주거지의 경계에 통합위생센터인 Suvidha Centre를 계획했습니다. 인도의 전통적인 저수 공간이자 공공·종교적 장소인 Tank Ghat과, 계단을 뜻하는 Ghat을 층위로 확장한 Dhobi Ghat에서 공간의 실마리를 찾았습니다.\n\n프로그램은 ‘정결의 층’, ‘생활의 층’, ‘회복의 층’으로 구성됩니다. 주변 주택의 불규칙한 규모를 반영한 직육면체 매스가 중앙 저수조를 둘러싸고, 여러 루프형 동선이 각 층을 연결합니다.\n\n유형: 4학년 도시설계 프로젝트 (우수작품 선정)\n프로그램: 통합위생센터, 종교시설\n층수: 지하 1층, 지상 3층",
-      "bodyEn": "Residents of Shivaji Nagar near Mumbai’s Deonar landfill make their livelihoods by sorting waste and collecting recyclable materials. While exposed to polluted air, water and hazardous substances, they lack basic infrastructure such as drinking water, public toilets and bathing facilities.\n\nThe proposed Suvidha Centre sits at the boundary between the landfill and the neighbourhood. Its spatial approach draws on the Tank Ghat as a reservoir and public and religious place, and on Dhobi Ghat’s interpretation of stepped layers.\n\nThe program is organised into layers of cleansing, daily life and recovery. Rectangular volumes reflecting the irregular scale of nearby homes surround a central reservoir, connected by multiple looping circulation routes.\n\nType: Fourth-year urban design project (selected as outstanding work)\nProgram: Integrated sanitation centre and religious facilities\nFloors: One basement and three above ground",
+      "bodyKo": "뭄바이 데오나르 매립지 인근의 쉬바지 나가르 주민들은 폐기물 분류와 재활용품 수집·판매로 생계를 이어갑니다. 오염된 공기와 물, 유해 물질에 노출되어 있지만 식수·공중화장실·목욕 시설 등 기본적인 위생 기반시설은 부족합니다.\n\n매립지와 쉬바지 나가르 사이를 세 개의 레이어로 나누는 마스터플랜을 먼저 세웠습니다. 매립지에 면한 ‘노동의 공간’에는 쓰레기 수거·분류 시설, 소각 발전소(WtE), 정수장이 있어 외부의 오염을 정화합니다. 가운데 ‘일상의 공간’은 분류한 쓰레기를 재가공해 파는 재활용 시장으로, 건물 높이를 주변 주거지와 비슷하게 맞췄습니다. 가장 안쪽 ‘성스러운 공간’에는 몸과 정신을 깨끗이 하는 통합위생센터가 놓입니다. 레이어는 기존 도로를 연장해 나누었습니다.\n\n이 통합위생센터가 Suvidha Centre입니다. 인도의 전통적인 저수 공간이자 공공·종교적 장소인 Tank Ghat과, 계단을 뜻하는 Ghat을 층위로 확장한 Dhobi Ghat에서 공간의 실마리를 찾았습니다.\n\n프로그램은 ‘정결의 층’, ‘생활의 층’, ‘회복의 층’으로 구성됩니다. 주변 주택의 불규칙한 규모를 반영한 직육면체 매스가 중앙 저수조를 둘러싸고, 여러 루프형 동선이 각 층을 연결합니다.\n\n유형: 4학년 도시설계 프로젝트 (우수작품 선정)\n프로그램: 통합위생센터, 종교시설\n층수: 지하 1층, 지상 3층",
+      "bodyEn": "Residents of Shivaji Nagar near Mumbai’s Deonar landfill make their livelihoods by sorting waste and collecting recyclable materials. While exposed to polluted air, water and hazardous substances, they lack basic infrastructure such as drinking water, public toilets and bathing facilities.\n\nThe masterplan first divides the land between the landfill and Shivaji Nagar into three layers. The labor space facing the landfill holds waste collection and sorting facilities, a waste-to-energy plant and a water treatment plant, where pollution from outside is cleaned. The everyday space in the middle is a recycling market where sorted waste is reprocessed and sold, with building heights close to those of the surrounding homes. The innermost sacred space holds the integrated sanitation centre, a place to cleanse body and mind. The layers follow extensions of the existing roads.\n\nThis sanitation centre is the Suvidha Centre. Its spatial approach draws on the Tank Ghat as a reservoir and public and religious place, and on Dhobi Ghat’s interpretation of stepped layers.\n\nThe program is organised into layers of cleansing, daily life and recovery. Rectangular volumes reflecting the irregular scale of nearby homes surround a central reservoir, connected by multiple looping circulation routes.\n\nType: Fourth-year urban design project (selected as outstanding work)\nProgram: Integrated sanitation centre and religious facilities\nFloors: One basement and three above ground",
       "categoryIds": [
         "079c36fc-70ba-4c69-b986-5b89eaef3c2e"
       ],
@@ -776,8 +776,88 @@
           "file": "2e51f6ac-0937-491c-a2e0-c1f1c68353e5.jpg.webp",
           "width": 2464,
           "height": 1728,
-          "altKo": "매립지와 주거지의 경계에 놓인 위생센터",
-          "altEn": "The centre between the landfill and the settlement"
+          "altKo": "매립지와 주거지 사이에 놓인 마스터플랜 전경",
+          "altEn": "The masterplan between the landfill and the settlement"
+        },
+        {
+          "id": "2ea62532-5e80-5a5c-b6d1-53c20a99446b",
+          "file": "bd7b1343-2bf3-5598-8cfd-2e0132f66448.png.webp",
+          "width": 3507,
+          "height": 2570,
+          "altKo": "매립지와 슬럼 지역",
+          "altEn": "Landfill and slum areas"
+        },
+        {
+          "id": "ad307865-19ec-5ed0-bbbf-9643dc06cd17",
+          "file": "3108009f-0394-5386-9f04-78142de24d9e.png.webp",
+          "width": 3507,
+          "height": 2570,
+          "altKo": "자연환경: 매립지를 감싸 흐르는 강",
+          "altEn": "Natural environment: the river around the landfill"
+        },
+        {
+          "id": "a55337af-ed2b-59fb-9bd0-07735609a8c1",
+          "file": "cb438d4d-cbbd-5730-bf0b-57dfcf7f3d6b.png.webp",
+          "width": 3507,
+          "height": 2570,
+          "altKo": "교통: 버스와 철도",
+          "altEn": "Traffic: buses and railways"
+        },
+        {
+          "id": "69b2955b-bca4-56aa-b2ea-f6375dba941b",
+          "file": "50733dbd-9226-5a34-8a47-0345844c4661.png.webp",
+          "width": 3507,
+          "height": 2570,
+          "altKo": "위생시설: 공중화장실, 보건소, Suvidha Centre",
+          "altEn": "Sanitation: public toilets, health centres and Suvidha Centres"
+        },
+        {
+          "id": "bd3e59ee-5a29-5081-88b5-b780140c712c",
+          "file": "2c1d5d76-610d-527f-9538-3486cb9f35fe.png.webp",
+          "width": 3507,
+          "height": 2570,
+          "altKo": "종교시설",
+          "altEn": "Places of worship"
+        },
+        {
+          "id": "f619b4f3-62df-56af-aee8-71a58e50d354",
+          "file": "bc7a9656-1b4b-51fb-bb2b-fdb6bbae29b5.png.webp",
+          "width": 2778,
+          "height": 4000,
+          "altKo": "뭄바이의 탱크 가트 위치",
+          "altEn": "Locations of tank ghats in Mumbai"
+        },
+        {
+          "id": "f25dcecc-b4fe-529b-8fe4-f9d3d5412f0a",
+          "file": "755cac3e-1c52-5995-98c5-0fc7bfc76358.png.webp",
+          "width": 4000,
+          "height": 1710,
+          "altKo": "매립지와 주거지 사이를 나눈 세 레이어",
+          "altEn": "Three layers between the landfill and the settlement"
+        },
+        {
+          "id": "31e9a6c6-819d-51a0-88ab-f9c60d54f4ac",
+          "file": "49c4abd0-815e-5c3d-9ba3-bd2889ce1233.png.webp",
+          "width": 4000,
+          "height": 2827,
+          "altKo": "마스터플랜 배치도",
+          "altEn": "Masterplan site plan"
+        },
+        {
+          "id": "93bba79d-bf6d-5367-a08c-44c217b28a70",
+          "file": "3236e9fc-328f-564d-8e1a-24481b41ae80.png.webp",
+          "width": 4000,
+          "height": 2143,
+          "altKo": "마스터플랜의 쓰레기와 물의 흐름",
+          "altEn": "Flows of waste and water through the masterplan"
+        },
+        {
+          "id": "b442a626-5f19-52ee-9fa7-1d6a8990f2f2",
+          "file": "b4fb1228-1371-57de-b6c9-d2337824c044.png.webp",
+          "width": 4000,
+          "height": 1255,
+          "altKo": "매립지에서 주거지까지 이어지는 마스터플랜 단면도",
+          "altEn": "Masterplan section from the landfill to the settlement"
         },
         {
           "id": "80b9d304-f2da-58be-a934-6041fd070961",
