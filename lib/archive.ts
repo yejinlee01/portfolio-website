@@ -5,7 +5,8 @@ export type Category = { id: string; nameKo: string; nameEn: string };
 export type ProjectImage = { id: string; file: string; width: number; height: number; altKo: string; altEn: string };
 export type Project = {
   id: string; titleKo: string; titleEn: string; year: string;
-  locationKo: string; locationEn: string; roleKo: string; roleEn: string; mediumKo: string; mediumEn: string;
+  typeKo: string; typeEn: string; locationKo: string; locationEn: string; scaleKo: string; scaleEn: string;
+  roleKo: string; roleEn: string; awardKo: string; awardEn: string;
   videoUrl: string; summaryKo: string; summaryEn: string; bodyKo: string; bodyEn: string;
   categoryIds: string[]; images: ProjectImage[];
 };

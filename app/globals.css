@@ -128,8 +128,9 @@
 @media(prefers-reduced-motion:reduce){.header-search{transition:none}}
 
 /* Match Projects detail text and separators to the landing-map detail view. */
-.detail-copy dl{display:grid;gap:7px;margin:0 0 22px;padding:14px 0;border-block:1px solid var(--line);font:12px/1.5 var(--mono)}
-.detail-copy dl>div{grid-template-columns:72px 1fr;gap:12px}
+.detail-copy dl{display:grid;gap:9px;margin:0 0 26px;padding:0;border:0;font:13px/1.5 var(--sans);word-break:keep-all}
+.title-sub{font-weight:300}
+.detail-copy dl>div{grid-template-columns:56px 1fr;gap:12px}
 .detail-copy dd{overflow-wrap:anywhere}
 .detail-copy .detail-body{margin:0 0 22px;font-size:14px;line-height:1.85;color:#383838;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
 

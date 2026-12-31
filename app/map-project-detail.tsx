@@ -26,7 +26,7 @@ export default function MapProjectDetail({ selection, title, language, onClose }
   const text = (ko: string, en: string) => language === "ko" ? ko || en : en || ko;
   const name = text(project.titleKo, project.titleEn);
   const alt = image ? text(image.altKo, image.altEn) : "";
-  const { body, metadata } = projectDetails(project, language);
+  const { name: heading, subtitle, body, metadata } = projectDetails(project, language);
   const otherImages = project.images.filter((photo) => photo.id !== image?.id);
 
 
@@ -72,7 +72,7 @@ export default function MapProjectDetail({ selection, title, language, onClose }
         {alt && alt !== name && <figcaption>{alt}</figcaption>}
       </figure>}
       <article className="map-detail-copy">
-        <h1 id={headingId}>{name}</h1>
+        <h1 id={headingId}>{heading}{subtitle && <> <span className="title-sub">{subtitle}</span></>}</h1>
         {metadata.length > 0 && <dl>{metadata.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}
         {body && <p className="map-detail-body">{body}</p>}
         {project.videoUrl && <a className="map-detail-video" href={project.videoUrl} target="_blank" rel="noopener noreferrer">{text("영상 보기 ↗", "Watch video ↗")}</a>}

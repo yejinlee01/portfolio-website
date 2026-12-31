@@ -6,7 +6,7 @@ export function searchProjects(projects: Project[], categories: Category[], quer
   if (!words.length) return [];
   return projects.filter(project => {
     const categoryNames = categories.filter(category => project.categoryIds.includes(category.id)).flatMap(category => [category.nameKo, category.nameEn]);
-    const text = normalize([project.titleKo, project.titleEn, project.summaryKo, project.summaryEn, project.bodyKo, project.bodyEn, project.year, project.locationKo, project.locationEn, project.roleKo, project.roleEn, project.mediumKo, project.mediumEn, ...categoryNames].filter(Boolean).join(" "));
+    const text = normalize([project.titleKo, project.titleEn, project.summaryKo, project.summaryEn, project.bodyKo, project.bodyEn, project.year, project.locationKo, project.locationEn, project.roleKo, project.roleEn, project.typeKo, project.typeEn, project.scaleKo, project.scaleEn, project.awardKo, project.awardEn, ...categoryNames].filter(Boolean).join(" "));
     return words.every(word => text.includes(word));
   });
 }
